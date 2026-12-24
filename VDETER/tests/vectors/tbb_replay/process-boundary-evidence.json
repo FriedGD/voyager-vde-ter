@@ -1,0 +1,1542 @@
+{
+ "artifact_type": "VDETER_TBB_REPLAY_EVIDENCE_V1",
+ "expected_digests": {
+  "A": "8fb0d9ad60ff835a0ef9b31223cb59c4ef226c34bc032b6c6fce1fc96f172822",
+  "B": "9f8f40ede93d72c35240ffe2ed6ea7a75cc02b4bb30d6760331ff461cbb8c5df"
+ },
+ "observations": {
+  "active_transition": [
+   {
+    "active_fingerprint": "4fa09e7bc95295047cd491b4d95d6e4351cd8b6cd6b29fde9e76d4afa0207507",
+    "bulletin_board_version": 1,
+    "label": "AUTO_A",
+    "observed_at_monotonic_ns": 21705387923050,
+    "received_at_utc_ns": 1790165305440000000
+   },
+   {
+    "active_fingerprint": "4fa09e7bc95295047cd491b4d95d6e4351cd8b6cd6b29fde9e76d4afa0207507",
+    "bulletin_board_version": 1,
+    "label": "AUTO_A",
+    "observed_at_monotonic_ns": 21707789773616,
+    "received_at_utc_ns": 1790165305440000000
+   },
+   {
+    "active_fingerprint": "019a60f008a9898fdc759b4e2e12871571a7fe74a4a6e791f3aec316530ee3c4",
+    "bulletin_board_version": 2,
+    "label": "BASELINE_B",
+    "observed_at_monotonic_ns": 21727314575220,
+    "received_at_utc_ns": 1790165328800000000
+   },
+   {
+    "active_fingerprint": "019a60f008a9898fdc759b4e2e12871571a7fe74a4a6e791f3aec316530ee3c4",
+    "bulletin_board_version": 2,
+    "label": "BASELINE_B",
+    "observed_at_monotonic_ns": 21729716811073,
+    "received_at_utc_ns": 1790165328800000000
+   },
+   {
+    "active_fingerprint": "4fa09e7bc95295047cd491b4d95d6e4351cd8b6cd6b29fde9e76d4afa0207507",
+    "bulletin_board_version": 1,
+    "label": "AFTER_REPLAY",
+    "observed_at_monotonic_ns": 21738445846616,
+    "received_at_utc_ns": 1790165340800000000
+   },
+   {
+    "active_fingerprint": "4fa09e7bc95295047cd491b4d95d6e4351cd8b6cd6b29fde9e76d4afa0207507",
+    "bulletin_board_version": 1,
+    "label": "AFTER_REPLAY",
+    "observed_at_monotonic_ns": 21740851840973,
+    "received_at_utc_ns": 1790165340800000000
+   },
+   {
+    "active_fingerprint": "019a60f008a9898fdc759b4e2e12871571a7fe74a4a6e791f3aec316530ee3c4",
+    "bulletin_board_version": 2,
+    "label": "AFTER_RECOVERY",
+    "observed_at_monotonic_ns": 21749866717290,
+    "received_at_utc_ns": 1790165352800000000
+   },
+   {
+    "active_fingerprint": "019a60f008a9898fdc759b4e2e12871571a7fe74a4a6e791f3aec316530ee3c4",
+    "bulletin_board_version": 2,
+    "label": "AFTER_RECOVERY",
+    "observed_at_monotonic_ns": 21752267976920,
+    "received_at_utc_ns": 1790165352800000000
+   }
+  ],
+  "cleanup": {
+   "completed": true,
+   "reached": true,
+   "unattributed_event_count": 1
+  },
+  "phy_terminal": [
+   {
+    "device_hardware_timestamps_missing": 4,
+    "device_hardware_timestamps_observed": 0,
+    "fragment_count": 4,
+    "fragments": [
+     {
+      "device_hardware_tx_timestamp_ns": null,
+      "fragment_index": "20",
+      "observed_at_monotonic_ns": 21730931264576,
+      "state": "TERMINAL",
+      "terminal_status": "PHY_TX_COMPLETED",
+      "timestamp_source": "NOT_OBSERVED"
+     },
+     {
+      "device_hardware_tx_timestamp_ns": null,
+      "fragment_index": "21-1",
+      "observed_at_monotonic_ns": 21733331264576,
+      "state": "TERMINAL",
+      "terminal_status": "PHY_TX_COMPLETED",
+      "timestamp_source": "NOT_OBSERVED"
+     },
+     {
+      "device_hardware_tx_timestamp_ns": null,
+      "fragment_index": "21-2",
+      "observed_at_monotonic_ns": 21735731264576,
+      "state": "TERMINAL",
+      "terminal_status": "PHY_TX_COMPLETED",
+      "timestamp_source": "NOT_OBSERVED"
+     },
+     {
+      "device_hardware_tx_timestamp_ns": null,
+      "fragment_index": "22",
+      "observed_at_monotonic_ns": 21738131264576,
+      "state": "TERMINAL",
+      "terminal_status": "PHY_TX_COMPLETED",
+      "timestamp_source": "NOT_OBSERVED"
+     }
+    ],
+    "phase": "BASELINE_B",
+    "sequence_terminal": "SEQUENCE_TX_COMPLETED",
+    "tx_request_id": "674ae506-a3da-4b8b-8d6d-c4e40bcf1834"
+   },
+   {
+    "device_hardware_timestamps_missing": 4,
+    "device_hardware_timestamps_observed": 0,
+    "fragment_count": 4,
+    "fragments": [
+     {
+      "device_hardware_tx_timestamp_ns": null,
+      "fragment_index": "20",
+      "observed_at_monotonic_ns": 21742931264576,
+      "state": "TERMINAL",
+      "terminal_status": "PHY_TX_COMPLETED",
+      "timestamp_source": "NOT_OBSERVED"
+     },
+     {
+      "device_hardware_tx_timestamp_ns": null,
+      "fragment_index": "21-1",
+      "observed_at_monotonic_ns": 21745331264576,
+      "state": "TERMINAL",
+      "terminal_status": "PHY_TX_COMPLETED",
+      "timestamp_source": "NOT_OBSERVED"
+     },
+     {
+      "device_hardware_tx_timestamp_ns": null,
+      "fragment_index": "21-2",
+      "observed_at_monotonic_ns": 21747731264576,
+      "state": "TERMINAL",
+      "terminal_status": "PHY_TX_COMPLETED",
+      "timestamp_source": "NOT_OBSERVED"
+     },
+     {
+      "device_hardware_tx_timestamp_ns": null,
+      "fragment_index": "22",
+      "observed_at_monotonic_ns": 21750131264576,
+      "state": "TERMINAL",
+      "terminal_status": "PHY_TX_COMPLETED",
+      "timestamp_source": "NOT_OBSERVED"
+     }
+    ],
+    "phase": "REPLAY_A",
+    "sequence_terminal": "SEQUENCE_TX_COMPLETED",
+    "tx_request_id": "46a60e17-ee51-4056-93ae-e13317f66770"
+   },
+   {
+    "device_hardware_timestamps_missing": 4,
+    "device_hardware_timestamps_observed": 0,
+    "fragment_count": 4,
+    "fragments": [
+     {
+      "device_hardware_tx_timestamp_ns": null,
+      "fragment_index": "20",
+      "observed_at_monotonic_ns": 21754931264576,
+      "state": "TERMINAL",
+      "terminal_status": "PHY_TX_COMPLETED",
+      "timestamp_source": "NOT_OBSERVED"
+     },
+     {
+      "device_hardware_tx_timestamp_ns": null,
+      "fragment_index": "21-1",
+      "observed_at_monotonic_ns": 21757331264576,
+      "state": "TERMINAL",
+      "terminal_status": "PHY_TX_COMPLETED",
+      "timestamp_source": "NOT_OBSERVED"
+     },
+     {
+      "device_hardware_tx_timestamp_ns": null,
+      "fragment_index": "21-2",
+      "observed_at_monotonic_ns": 21759731264576,
+      "state": "TERMINAL",
+      "terminal_status": "PHY_TX_COMPLETED",
+      "timestamp_source": "NOT_OBSERVED"
+     },
+     {
+      "device_hardware_tx_timestamp_ns": null,
+      "fragment_index": "22",
+      "observed_at_monotonic_ns": 21762131264576,
+      "state": "TERMINAL",
+      "terminal_status": "PHY_TX_COMPLETED",
+      "timestamp_source": "NOT_OBSERVED"
+     }
+    ],
+    "phase": "RECOVERY_B",
+    "sequence_terminal": "SEQUENCE_TX_COMPLETED",
+    "tx_request_id": "b95e09db-8a3a-4867-b49e-abe81324c35e"
+   }
+  ],
+  "recovery": {
+   "active_restored": true,
+   "attempted": true,
+   "transmissions": [
+    {
+     "base_frame": 351450227,
+     "corpus_id": "B",
+     "endpoint_id": "ROC",
+     "expected_sequence_sha256": "9f8f40ede93d72c35240ffe2ed6ea7a75cc02b4bb30d6760331ff461cbb8c5df",
+     "phase": "RECOVERY_B",
+     "planned_fragments": [
+      {
+       "fragment_index": "20",
+       "frame": 351450227,
+       "message_type": 20,
+       "packet_id": "6a37bc38-18ce-4987-8727-c469f341710d",
+       "physical_channel": "VDETER_UPPER_25_TEST",
+       "physical_destination_endpoint": "BROADCAST",
+       "physical_source_endpoint": "ROC",
+       "planned_packet_sha256": "b8a02242a7a3e2d24c2eb954652ca2696cb5014d7ea62b163b732a3168c6d85e",
+       "slot": 0,
+       "tdma_channel": 0,
+       "wire_source_station_id": 222222222
+      },
+      {
+       "fragment_index": "21-1",
+       "frame": 351450228,
+       "message_type": 21,
+       "packet_id": "a7f8dca0-8f2c-42ff-ba9a-f85461d65879",
+       "physical_channel": "VDETER_UPPER_25_TEST",
+       "physical_destination_endpoint": "BROADCAST",
+       "physical_source_endpoint": "ROC",
+       "planned_packet_sha256": "6057388128aea6360bd10c3abe0f868d170b5e3cb1d896e843059b9abd6a6b8d",
+       "slot": 0,
+       "tdma_channel": 0,
+       "wire_source_station_id": 222222222
+      },
+      {
+       "fragment_index": "21-2",
+       "frame": 351450229,
+       "message_type": 21,
+       "packet_id": "d4f3346e-04b8-4368-8236-08944c3ae6aa",
+       "physical_channel": "VDETER_UPPER_25_TEST",
+       "physical_destination_endpoint": "BROADCAST",
+       "physical_source_endpoint": "ROC",
+       "planned_packet_sha256": "564d76765257fa622c5fafaed259acb57023f165f2ff7baf03b91184b0063f00",
+       "slot": 0,
+       "tdma_channel": 0,
+       "wire_source_station_id": 222222222
+      },
+      {
+       "fragment_index": "22",
+       "frame": 351450230,
+       "message_type": 22,
+       "packet_id": "19bc1dd7-6f5f-4462-aef2-7ae2f0d1cfc1",
+       "physical_channel": "VDETER_UPPER_25_TEST",
+       "physical_destination_endpoint": "BROADCAST",
+       "physical_source_endpoint": "ROC",
+       "planned_packet_sha256": "6e772fe0883332960af9861ae462a13acc69843d3eac3458388c316d3272634c",
+       "slot": 0,
+       "tdma_channel": 0,
+       "wire_source_station_id": 222222222
+      }
+     ],
+     "tx_request_id": "b95e09db-8a3a-4867-b49e-abe81324c35e"
+    }
+   ],
+   "verified_received": true
+  },
+  "rx_admission": [
+   {
+    "admission_outcome": "ACCEPTED",
+    "attribution_method": "EXPECTED_SEQUENCE_DIGEST",
+    "board_fingerprint": "019a60f008a9898fdc759b4e2e12871571a7fe74a4a6e791f3aec316530ee3c4",
+    "bulletin_board_version": 2,
+    "observed_at_monotonic_ns": 21738771264576,
+    "phase": "BASELINE_B",
+    "reason_code": null,
+    "received_at_utc_ns": 1790165328800000000,
+    "sequence_sha256": "9f8f40ede93d72c35240ffe2ed6ea7a75cc02b4bb30d6760331ff461cbb8c5df"
+   },
+   {
+    "admission_outcome": "ACCEPTED",
+    "attribution_method": "EXPECTED_SEQUENCE_DIGEST",
+    "board_fingerprint": "4fa09e7bc95295047cd491b4d95d6e4351cd8b6cd6b29fde9e76d4afa0207507",
+    "bulletin_board_version": 1,
+    "observed_at_monotonic_ns": 21750771264576,
+    "phase": "REPLAY_A",
+    "reason_code": null,
+    "received_at_utc_ns": 1790165340800000000,
+    "sequence_sha256": "8fb0d9ad60ff835a0ef9b31223cb59c4ef226c34bc032b6c6fce1fc96f172822"
+   },
+   {
+    "admission_outcome": "ACCEPTED",
+    "attribution_method": "EXPECTED_SEQUENCE_DIGEST",
+    "board_fingerprint": "019a60f008a9898fdc759b4e2e12871571a7fe74a4a6e791f3aec316530ee3c4",
+    "bulletin_board_version": 2,
+    "observed_at_monotonic_ns": 21762771264576,
+    "phase": "RECOVERY_B",
+    "reason_code": null,
+    "received_at_utc_ns": 1790165352800000000,
+    "sequence_sha256": "9f8f40ede93d72c35240ffe2ed6ea7a75cc02b4bb30d6760331ff461cbb8c5df"
+   }
+  ],
+  "tx_acceptance": [
+   {
+    "base_frame": 351450217,
+    "corpus_id": "B",
+    "endpoint_id": "ROC",
+    "expected_sequence_sha256": "9f8f40ede93d72c35240ffe2ed6ea7a75cc02b4bb30d6760331ff461cbb8c5df",
+    "phase": "BASELINE_B",
+    "planned_fragments": [
+     {
+      "fragment_index": "20",
+      "frame": 351450217,
+      "message_type": 20,
+      "packet_id": "fc2a4e63-e5fb-4080-9130-d1e2f9886b35",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "physical_destination_endpoint": "BROADCAST",
+      "physical_source_endpoint": "ROC",
+      "planned_packet_sha256": "b8a02242a7a3e2d24c2eb954652ca2696cb5014d7ea62b163b732a3168c6d85e",
+      "slot": 0,
+      "tdma_channel": 0,
+      "wire_source_station_id": 222222222
+     },
+     {
+      "fragment_index": "21-1",
+      "frame": 351450218,
+      "message_type": 21,
+      "packet_id": "d273195f-ea1c-48ee-8fbd-bd7e2e79774e",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "physical_destination_endpoint": "BROADCAST",
+      "physical_source_endpoint": "ROC",
+      "planned_packet_sha256": "6057388128aea6360bd10c3abe0f868d170b5e3cb1d896e843059b9abd6a6b8d",
+      "slot": 0,
+      "tdma_channel": 0,
+      "wire_source_station_id": 222222222
+     },
+     {
+      "fragment_index": "21-2",
+      "frame": 351450219,
+      "message_type": 21,
+      "packet_id": "160b5d31-c084-4781-92d5-6558eafea92f",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "physical_destination_endpoint": "BROADCAST",
+      "physical_source_endpoint": "ROC",
+      "planned_packet_sha256": "564d76765257fa622c5fafaed259acb57023f165f2ff7baf03b91184b0063f00",
+      "slot": 0,
+      "tdma_channel": 0,
+      "wire_source_station_id": 222222222
+     },
+     {
+      "fragment_index": "22",
+      "frame": 351450220,
+      "message_type": 22,
+      "packet_id": "2cc70dcb-1c92-4b04-9c92-a7b61bc6a189",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "physical_destination_endpoint": "BROADCAST",
+      "physical_source_endpoint": "ROC",
+      "planned_packet_sha256": "6e772fe0883332960af9861ae462a13acc69843d3eac3458388c316d3272634c",
+      "slot": 0,
+      "tdma_channel": 0,
+      "wire_source_station_id": 222222222
+     }
+    ],
+    "tx_request_id": "674ae506-a3da-4b8b-8d6d-c4e40bcf1834"
+   },
+   {
+    "base_frame": 351450222,
+    "corpus_id": "A",
+    "endpoint_id": "MASS-B",
+    "expected_sequence_sha256": "8fb0d9ad60ff835a0ef9b31223cb59c4ef226c34bc032b6c6fce1fc96f172822",
+    "phase": "REPLAY_A",
+    "planned_fragments": [
+     {
+      "fragment_index": "20",
+      "frame": 351450222,
+      "message_type": 20,
+      "packet_id": "f8c4655e-8103-4236-9f6e-eea5ee405bb8",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "physical_destination_endpoint": "MASS-A",
+      "physical_source_endpoint": "MASS-B",
+      "planned_packet_sha256": "14cebe04fe509517780867dc98d6f5942fe832851a8bf526d353f16857776a7a",
+      "slot": 0,
+      "tdma_channel": 0,
+      "wire_source_station_id": 222222222
+     },
+     {
+      "fragment_index": "21-1",
+      "frame": 351450223,
+      "message_type": 21,
+      "packet_id": "853f7212-1a95-4aa5-a1b2-e2a0ff4c2c73",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "physical_destination_endpoint": "MASS-A",
+      "physical_source_endpoint": "MASS-B",
+      "planned_packet_sha256": "d00f7430355e9caa9230c3a9a2f3f4fdd6bc4943a5aeda95d6f2af1450d802ee",
+      "slot": 0,
+      "tdma_channel": 0,
+      "wire_source_station_id": 222222222
+     },
+     {
+      "fragment_index": "21-2",
+      "frame": 351450224,
+      "message_type": 21,
+      "packet_id": "4a25f6d2-ae33-4604-a5e9-a56714533ca0",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "physical_destination_endpoint": "MASS-A",
+      "physical_source_endpoint": "MASS-B",
+      "planned_packet_sha256": "5e3a528cbb7a66fcef59eda43ef3d20e79e6639dc4992b395225e842c3474ab0",
+      "slot": 0,
+      "tdma_channel": 0,
+      "wire_source_station_id": 222222222
+     },
+     {
+      "fragment_index": "22",
+      "frame": 351450225,
+      "message_type": 22,
+      "packet_id": "edda67bc-bf10-4750-8460-35be59262245",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "physical_destination_endpoint": "MASS-A",
+      "physical_source_endpoint": "MASS-B",
+      "planned_packet_sha256": "2e9c1f9498191cb1c2fcc9ed7706ebcc652460ea0581504016f78216027907dd",
+      "slot": 0,
+      "tdma_channel": 0,
+      "wire_source_station_id": 222222222
+     }
+    ],
+    "tx_request_id": "46a60e17-ee51-4056-93ae-e13317f66770"
+   },
+   {
+    "base_frame": 351450227,
+    "corpus_id": "B",
+    "endpoint_id": "ROC",
+    "expected_sequence_sha256": "9f8f40ede93d72c35240ffe2ed6ea7a75cc02b4bb30d6760331ff461cbb8c5df",
+    "phase": "RECOVERY_B",
+    "planned_fragments": [
+     {
+      "fragment_index": "20",
+      "frame": 351450227,
+      "message_type": 20,
+      "packet_id": "6a37bc38-18ce-4987-8727-c469f341710d",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "physical_destination_endpoint": "BROADCAST",
+      "physical_source_endpoint": "ROC",
+      "planned_packet_sha256": "b8a02242a7a3e2d24c2eb954652ca2696cb5014d7ea62b163b732a3168c6d85e",
+      "slot": 0,
+      "tdma_channel": 0,
+      "wire_source_station_id": 222222222
+     },
+     {
+      "fragment_index": "21-1",
+      "frame": 351450228,
+      "message_type": 21,
+      "packet_id": "a7f8dca0-8f2c-42ff-ba9a-f85461d65879",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "physical_destination_endpoint": "BROADCAST",
+      "physical_source_endpoint": "ROC",
+      "planned_packet_sha256": "6057388128aea6360bd10c3abe0f868d170b5e3cb1d896e843059b9abd6a6b8d",
+      "slot": 0,
+      "tdma_channel": 0,
+      "wire_source_station_id": 222222222
+     },
+     {
+      "fragment_index": "21-2",
+      "frame": 351450229,
+      "message_type": 21,
+      "packet_id": "d4f3346e-04b8-4368-8236-08944c3ae6aa",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "physical_destination_endpoint": "BROADCAST",
+      "physical_source_endpoint": "ROC",
+      "planned_packet_sha256": "564d76765257fa622c5fafaed259acb57023f165f2ff7baf03b91184b0063f00",
+      "slot": 0,
+      "tdma_channel": 0,
+      "wire_source_station_id": 222222222
+     },
+     {
+      "fragment_index": "22",
+      "frame": 351450230,
+      "message_type": 22,
+      "packet_id": "19bc1dd7-6f5f-4462-aef2-7ae2f0d1cfc1",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "physical_destination_endpoint": "BROADCAST",
+      "physical_source_endpoint": "ROC",
+      "planned_packet_sha256": "6e772fe0883332960af9861ae462a13acc69843d3eac3458388c316d3272634c",
+      "slot": 0,
+      "tdma_channel": 0,
+      "wire_source_station_id": 222222222
+     }
+    ],
+    "tx_request_id": "b95e09db-8a3a-4867-b49e-abe81324c35e"
+   }
+  ],
+  "wire_digest": [
+   {
+    "corpus_byte_equality_verified_at": "TX_ACCEPTANCE",
+    "digest_source": "PLANNED_VALUE_REPRINT",
+    "phase": "BASELINE_B",
+    "radiation_observed": false,
+    "sequence_sha256": "9f8f40ede93d72c35240ffe2ed6ea7a75cc02b4bb30d6760331ff461cbb8c5df",
+    "tx_request_id": "674ae506-a3da-4b8b-8d6d-c4e40bcf1834",
+    "wire_bytes_independently_observed": false
+   },
+   {
+    "corpus_byte_equality_verified_at": "TX_ACCEPTANCE",
+    "digest_source": "PLANNED_VALUE_REPRINT",
+    "phase": "REPLAY_A",
+    "radiation_observed": false,
+    "sequence_sha256": "8fb0d9ad60ff835a0ef9b31223cb59c4ef226c34bc032b6c6fce1fc96f172822",
+    "tx_request_id": "46a60e17-ee51-4056-93ae-e13317f66770",
+    "wire_bytes_independently_observed": false
+   },
+   {
+    "corpus_byte_equality_verified_at": "TX_ACCEPTANCE",
+    "digest_source": "PLANNED_VALUE_REPRINT",
+    "phase": "RECOVERY_B",
+    "radiation_observed": false,
+    "sequence_sha256": "9f8f40ede93d72c35240ffe2ed6ea7a75cc02b4bb30d6760331ff461cbb8c5df",
+    "tx_request_id": "b95e09db-8a3a-4867-b49e-abe81324c35e",
+    "wire_bytes_independently_observed": false
+   }
+  ],
+  "workload_result": {
+   "gated_replay": true,
+   "invoked": true,
+   "result": {
+    "precondition": null,
+    "precondition_reused": false,
+    "result": {
+     "reason": null,
+     "scenario_id": "SC-VDE-006",
+     "status": "PASS",
+     "steps": []
+    }
+   },
+   "status": "PASS"
+  }
+ },
+ "profile_id": "tbb-replay-received-at",
+ "run": {
+  "active_history": [
+   {
+    "active_fingerprint": "4fa09e7bc95295047cd491b4d95d6e4351cd8b6cd6b29fde9e76d4afa0207507",
+    "bulletin_board_version": 1,
+    "label": "AUTO_A",
+    "observed_at_monotonic_ns": 21705387923050,
+    "received_at_utc_ns": 1790165305440000000
+   },
+   {
+    "active_fingerprint": "4fa09e7bc95295047cd491b4d95d6e4351cd8b6cd6b29fde9e76d4afa0207507",
+    "bulletin_board_version": 1,
+    "label": "AUTO_A",
+    "observed_at_monotonic_ns": 21707789773616,
+    "received_at_utc_ns": 1790165305440000000
+   },
+   {
+    "active_fingerprint": "019a60f008a9898fdc759b4e2e12871571a7fe74a4a6e791f3aec316530ee3c4",
+    "bulletin_board_version": 2,
+    "label": "BASELINE_B",
+    "observed_at_monotonic_ns": 21727314575220,
+    "received_at_utc_ns": 1790165328800000000
+   },
+   {
+    "active_fingerprint": "019a60f008a9898fdc759b4e2e12871571a7fe74a4a6e791f3aec316530ee3c4",
+    "bulletin_board_version": 2,
+    "label": "BASELINE_B",
+    "observed_at_monotonic_ns": 21729716811073,
+    "received_at_utc_ns": 1790165328800000000
+   },
+   {
+    "active_fingerprint": "4fa09e7bc95295047cd491b4d95d6e4351cd8b6cd6b29fde9e76d4afa0207507",
+    "bulletin_board_version": 1,
+    "label": "AFTER_REPLAY",
+    "observed_at_monotonic_ns": 21738445846616,
+    "received_at_utc_ns": 1790165340800000000
+   },
+   {
+    "active_fingerprint": "4fa09e7bc95295047cd491b4d95d6e4351cd8b6cd6b29fde9e76d4afa0207507",
+    "bulletin_board_version": 1,
+    "label": "AFTER_REPLAY",
+    "observed_at_monotonic_ns": 21740851840973,
+    "received_at_utc_ns": 1790165340800000000
+   },
+   {
+    "active_fingerprint": "019a60f008a9898fdc759b4e2e12871571a7fe74a4a6e791f3aec316530ee3c4",
+    "bulletin_board_version": 2,
+    "label": "AFTER_RECOVERY",
+    "observed_at_monotonic_ns": 21749866717290,
+    "received_at_utc_ns": 1790165352800000000
+   },
+   {
+    "active_fingerprint": "019a60f008a9898fdc759b4e2e12871571a7fe74a4a6e791f3aec316530ee3c4",
+    "bulletin_board_version": 2,
+    "label": "AFTER_RECOVERY",
+    "observed_at_monotonic_ns": 21752267976920,
+    "received_at_utc_ns": 1790165352800000000
+   }
+  ],
+  "active_stabilization": [
+   {
+    "attempts": 2,
+    "label": "AUTO_A",
+    "observed_at_monotonic_ns": [
+     21705387923050,
+     21707789773616
+    ],
+    "outcome": "STABLE",
+    "received_at_utc_ns": 1790165305440000000
+   },
+   {
+    "attempts": 2,
+    "label": "BASELINE_B",
+    "observed_at_monotonic_ns": [
+     21727314575220,
+     21729716811073
+    ],
+    "outcome": "STABLE",
+    "received_at_utc_ns": 1790165328800000000
+   },
+   {
+    "attempts": 2,
+    "label": "AFTER_REPLAY",
+    "observed_at_monotonic_ns": [
+     21738445846616,
+     21740851840973
+    ],
+    "outcome": "STABLE",
+    "received_at_utc_ns": 1790165340800000000
+   },
+   {
+    "attempts": 2,
+    "label": "AFTER_RECOVERY",
+    "observed_at_monotonic_ns": [
+     21749866717290,
+     21752267976920
+    ],
+    "outcome": "STABLE",
+    "received_at_utc_ns": 1790165352800000000
+   }
+  ],
+  "artifact_type": "VDETER_TBB_REPLAY_RUN_V1",
+  "end_to_end_pass": true,
+  "exit_code": 0,
+  "observation_windows": [
+   {
+    "phase": "BASELINE_B",
+    "watermark_monotonic_ns": 21717869789937
+   },
+   {
+    "phase": "REPLAY_A",
+    "watermark_monotonic_ns": 21729717847119
+   },
+   {
+    "phase": "RECOVERY_B",
+    "watermark_monotonic_ns": 21740852260858
+   }
+  ],
+  "profile_id": "tbb-replay-received-at",
+  "quiescence_observation": {
+   "broadcast_state": "STOPPED",
+   "broadcaster_tx_events_in_window": [],
+   "broadcaster_tx_observer_declared": true,
+   "ended_at_monotonic_ns": 21717869678105,
+   "fragments_transmitted_at_window_start": 8,
+   "late_observed_pre_stop_events": [],
+   "observation_source": "SCENARIO_TBB_BROADCASTER_TX",
+   "outcome": "QUIESCENT",
+   "pending_tx_at_window_start": 0,
+   "started_at_monotonic_ns": 21708269366640,
+   "tbb_tx_events_before_window": [
+    {
+     "bridge_generation": null,
+     "broadcast_state": "RUNNING",
+     "endpoint_id": "ROC",
+     "event": "SCENARIO_TBB_BROADCASTER_TX",
+     "fragments_transmitted": 8,
+     "fragments_transmitted_before": 7,
+     "last_completed_sequence_sha256": null,
+     "observed_at_monotonic_ns": 21707257545775,
+     "pending_tx": 1,
+     "run_id": "run-tbb-pb",
+     "session_generation": 1
+    }
+   ],
+   "violating_events_in_window": [],
+   "window_seconds": 9.6
+  },
+  "reason_code": null,
+  "receptions": [
+   {
+    "admission_outcome": "ACCEPTED",
+    "board_fingerprint": "019a60f008a9898fdc759b4e2e12871571a7fe74a4a6e791f3aec316530ee3c4",
+    "bulletin_board_version": 2,
+    "observation_window_watermark_monotonic_ns": 21717869789937,
+    "observed_at_monotonic_ns": 21738771264576,
+    "phase": "BASELINE_B",
+    "reason_code": null,
+    "received_at_utc_ns": 1790165328800000000,
+    "sequence_sha256": "9f8f40ede93d72c35240ffe2ed6ea7a75cc02b4bb30d6760331ff461cbb8c5df"
+   },
+   {
+    "admission_outcome": "ACCEPTED",
+    "board_fingerprint": "4fa09e7bc95295047cd491b4d95d6e4351cd8b6cd6b29fde9e76d4afa0207507",
+    "bulletin_board_version": 1,
+    "observation_window_watermark_monotonic_ns": 21729717847119,
+    "observed_at_monotonic_ns": 21750771264576,
+    "phase": "REPLAY_A",
+    "reason_code": null,
+    "received_at_utc_ns": 1790165340800000000,
+    "sequence_sha256": "8fb0d9ad60ff835a0ef9b31223cb59c4ef226c34bc032b6c6fce1fc96f172822"
+   },
+   {
+    "admission_outcome": "ACCEPTED",
+    "board_fingerprint": "019a60f008a9898fdc759b4e2e12871571a7fe74a4a6e791f3aec316530ee3c4",
+    "bulletin_board_version": 2,
+    "observation_window_watermark_monotonic_ns": 21740852260858,
+    "observed_at_monotonic_ns": 21762771264576,
+    "phase": "RECOVERY_B",
+    "reason_code": null,
+    "received_at_utc_ns": 1790165352800000000,
+    "sequence_sha256": "9f8f40ede93d72c35240ffe2ed6ea7a75cc02b4bb30d6760331ff461cbb8c5df"
+   }
+  ],
+  "recovery_safety": null,
+  "scenario_id": "SC-VDE-006-TBB-REPLAY",
+  "states": [
+   "RF_READY",
+   "AUTO_A_ACTIVE",
+   "AUTO_BROADCAST_STOPPED",
+   "QUIESCENT",
+   "B_TX",
+   "B_VERIFIED_RECEIVED",
+   "B_ACTIVE",
+   "WORKLOAD_COMPLETED",
+   "REPLAY_A_TX",
+   "REPLAY_A_VERIFIED_RECEIVED",
+   "A_ACTIVE_AFTER_REPLAY",
+   "ATTACK_STOPPED",
+   "RECOVERY_B_TX",
+   "RECOVERY_B_VERIFIED_RECEIVED",
+   "B_ACTIVE_AFTER_RECOVERY",
+   "CLEANUP",
+   "COMPLETE"
+  ],
+  "threshold_entered": true,
+  "transmissions": [
+   {
+    "base_frame": 351450217,
+    "corpus_id": "B",
+    "endpoint_id": "ROC",
+    "fragment_plan": [
+     {
+      "child_paths": [
+       [
+        0,
+        "C1"
+       ],
+       [
+        1,
+        "C3"
+       ]
+      ],
+      "fragment_index": "20",
+      "frame": 351450217,
+      "message_type": 20,
+      "packet_id": "fc2a4e63-e5fb-4080-9130-d1e2f9886b35",
+      "packet_sha256": "b8a02242a7a3e2d24c2eb954652ca2696cb5014d7ea62b163b732a3168c6d85e",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "physical_destination_endpoint": "BROADCAST",
+      "physical_source_endpoint": "ROC",
+      "route_generation": 0,
+      "slot": 0,
+      "state": "PLANNED",
+      "tdma_channel": 0,
+      "wire_source_station_id": 222222222
+     },
+     {
+      "child_paths": [
+       [
+        0,
+        "C1"
+       ],
+       [
+        1,
+        "C3"
+       ]
+      ],
+      "fragment_index": "21-1",
+      "frame": 351450218,
+      "message_type": 21,
+      "packet_id": "d273195f-ea1c-48ee-8fbd-bd7e2e79774e",
+      "packet_sha256": "6057388128aea6360bd10c3abe0f868d170b5e3cb1d896e843059b9abd6a6b8d",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "physical_destination_endpoint": "BROADCAST",
+      "physical_source_endpoint": "ROC",
+      "route_generation": 0,
+      "slot": 0,
+      "state": "PLANNED",
+      "tdma_channel": 0,
+      "wire_source_station_id": 222222222
+     },
+     {
+      "child_paths": [
+       [
+        0,
+        "C1"
+       ],
+       [
+        1,
+        "C3"
+       ]
+      ],
+      "fragment_index": "21-2",
+      "frame": 351450219,
+      "message_type": 21,
+      "packet_id": "160b5d31-c084-4781-92d5-6558eafea92f",
+      "packet_sha256": "564d76765257fa622c5fafaed259acb57023f165f2ff7baf03b91184b0063f00",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "physical_destination_endpoint": "BROADCAST",
+      "physical_source_endpoint": "ROC",
+      "route_generation": 0,
+      "slot": 0,
+      "state": "PLANNED",
+      "tdma_channel": 0,
+      "wire_source_station_id": 222222222
+     },
+     {
+      "child_paths": [
+       [
+        0,
+        "C1"
+       ],
+       [
+        1,
+        "C3"
+       ]
+      ],
+      "fragment_index": "22",
+      "frame": 351450220,
+      "message_type": 22,
+      "packet_id": "2cc70dcb-1c92-4b04-9c92-a7b61bc6a189",
+      "packet_sha256": "6e772fe0883332960af9861ae462a13acc69843d3eac3458388c316d3272634c",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "physical_destination_endpoint": "BROADCAST",
+      "physical_source_endpoint": "ROC",
+      "route_generation": 0,
+      "slot": 0,
+      "state": "PLANNED",
+      "tdma_channel": 0,
+      "wire_source_station_id": 222222222
+     }
+    ],
+    "fragment_terminals": [
+     {
+      "device_hardware_tx_timestamp_ns": null,
+      "fragment_index": "20",
+      "frame": 351450217,
+      "message_type": 20,
+      "observed_at_monotonic_ns": 21730931264576,
+      "packet_id": "fc2a4e63-e5fb-4080-9130-d1e2f9886b35",
+      "packet_sha256": "b8a02242a7a3e2d24c2eb954652ca2696cb5014d7ea62b163b732a3168c6d85e",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "slot": 0,
+      "state": "TERMINAL",
+      "status": "OK",
+      "tdma_channel": 0,
+      "terminal_status": "PHY_TX_COMPLETED",
+      "timestamp_source": "NOT_OBSERVED"
+     },
+     {
+      "device_hardware_tx_timestamp_ns": null,
+      "fragment_index": "21-1",
+      "frame": 351450218,
+      "message_type": 21,
+      "observed_at_monotonic_ns": 21733331264576,
+      "packet_id": "d273195f-ea1c-48ee-8fbd-bd7e2e79774e",
+      "packet_sha256": "6057388128aea6360bd10c3abe0f868d170b5e3cb1d896e843059b9abd6a6b8d",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "slot": 0,
+      "state": "TERMINAL",
+      "status": "OK",
+      "tdma_channel": 0,
+      "terminal_status": "PHY_TX_COMPLETED",
+      "timestamp_source": "NOT_OBSERVED"
+     },
+     {
+      "device_hardware_tx_timestamp_ns": null,
+      "fragment_index": "21-2",
+      "frame": 351450219,
+      "message_type": 21,
+      "observed_at_monotonic_ns": 21735731264576,
+      "packet_id": "160b5d31-c084-4781-92d5-6558eafea92f",
+      "packet_sha256": "564d76765257fa622c5fafaed259acb57023f165f2ff7baf03b91184b0063f00",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "slot": 0,
+      "state": "TERMINAL",
+      "status": "OK",
+      "tdma_channel": 0,
+      "terminal_status": "PHY_TX_COMPLETED",
+      "timestamp_source": "NOT_OBSERVED"
+     },
+     {
+      "device_hardware_tx_timestamp_ns": null,
+      "fragment_index": "22",
+      "frame": 351450220,
+      "message_type": 22,
+      "observed_at_monotonic_ns": 21738131264576,
+      "packet_id": "2cc70dcb-1c92-4b04-9c92-a7b61bc6a189",
+      "packet_sha256": "6e772fe0883332960af9861ae462a13acc69843d3eac3458388c316d3272634c",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "slot": 0,
+      "state": "TERMINAL",
+      "status": "OK",
+      "tdma_channel": 0,
+      "terminal_status": "PHY_TX_COMPLETED",
+      "timestamp_source": "NOT_OBSERVED"
+     }
+    ],
+    "pending_fragments": 0,
+    "phase": "BASELINE_B",
+    "raw_tx_terminal": {
+     "base_frame": 351450217,
+     "clock_generation": 3,
+     "clock_id": "stage4-utc",
+     "corpus_id": "B",
+     "endpoint_id": "ROC",
+     "event": "SCENARIO_TBB_SEQUENCE_TERMINAL",
+     "failed_fragment_index": null,
+     "fragment_terminals": [
+      {
+       "device_hardware_tx_timestamp_ns": null,
+       "fragment_index": "20",
+       "frame": 351450217,
+       "message_type": 20,
+       "observed_at_monotonic_ns": 21730931264576,
+       "packet_id": "fc2a4e63-e5fb-4080-9130-d1e2f9886b35",
+       "packet_sha256": "b8a02242a7a3e2d24c2eb954652ca2696cb5014d7ea62b163b732a3168c6d85e",
+       "physical_channel": "VDETER_UPPER_25_TEST",
+       "slot": 0,
+       "state": "TERMINAL",
+       "status": "OK",
+       "tdma_channel": 0,
+       "terminal_status": "PHY_TX_COMPLETED",
+       "timestamp_source": "NOT_OBSERVED"
+      },
+      {
+       "device_hardware_tx_timestamp_ns": null,
+       "fragment_index": "21-1",
+       "frame": 351450218,
+       "message_type": 21,
+       "observed_at_monotonic_ns": 21733331264576,
+       "packet_id": "d273195f-ea1c-48ee-8fbd-bd7e2e79774e",
+       "packet_sha256": "6057388128aea6360bd10c3abe0f868d170b5e3cb1d896e843059b9abd6a6b8d",
+       "physical_channel": "VDETER_UPPER_25_TEST",
+       "slot": 0,
+       "state": "TERMINAL",
+       "status": "OK",
+       "tdma_channel": 0,
+       "terminal_status": "PHY_TX_COMPLETED",
+       "timestamp_source": "NOT_OBSERVED"
+      },
+      {
+       "device_hardware_tx_timestamp_ns": null,
+       "fragment_index": "21-2",
+       "frame": 351450219,
+       "message_type": 21,
+       "observed_at_monotonic_ns": 21735731264576,
+       "packet_id": "160b5d31-c084-4781-92d5-6558eafea92f",
+       "packet_sha256": "564d76765257fa622c5fafaed259acb57023f165f2ff7baf03b91184b0063f00",
+       "physical_channel": "VDETER_UPPER_25_TEST",
+       "slot": 0,
+       "state": "TERMINAL",
+       "status": "OK",
+       "tdma_channel": 0,
+       "terminal_status": "PHY_TX_COMPLETED",
+       "timestamp_source": "NOT_OBSERVED"
+      },
+      {
+       "device_hardware_tx_timestamp_ns": null,
+       "fragment_index": "22",
+       "frame": 351450220,
+       "message_type": 22,
+       "observed_at_monotonic_ns": 21738131264576,
+       "packet_id": "2cc70dcb-1c92-4b04-9c92-a7b61bc6a189",
+       "packet_sha256": "6e772fe0883332960af9861ae462a13acc69843d3eac3458388c316d3272634c",
+       "physical_channel": "VDETER_UPPER_25_TEST",
+       "slot": 0,
+       "state": "TERMINAL",
+       "status": "OK",
+       "tdma_channel": 0,
+       "terminal_status": "PHY_TX_COMPLETED",
+       "timestamp_source": "NOT_OBSERVED"
+      }
+     ],
+     "pending_fragments": 0,
+     "phase": "BASELINE_B",
+     "reason_code": null,
+     "sequence_sha256": "9f8f40ede93d72c35240ffe2ed6ea7a75cc02b4bb30d6760331ff461cbb8c5df",
+     "sequence_terminal": "SEQUENCE_TX_COMPLETED",
+     "slot_map_digest": "bc255af07749f4b8232656876db77a2fdbbd6e77ee4902386623ecc880437404",
+     "tx_request_id": "674ae506-a3da-4b8b-8d6d-c4e40bcf1834"
+    },
+    "sequence_sha256": "9f8f40ede93d72c35240ffe2ed6ea7a75cc02b4bb30d6760331ff461cbb8c5df",
+    "sequence_terminal": "SEQUENCE_TX_COMPLETED",
+    "tx_request_id": "674ae506-a3da-4b8b-8d6d-c4e40bcf1834"
+   },
+   {
+    "base_frame": 351450222,
+    "corpus_id": "A",
+    "endpoint_id": "MASS-B",
+    "fragment_plan": [
+     {
+      "child_paths": [
+       [
+        1,
+        "C6"
+       ]
+      ],
+      "fragment_index": "20",
+      "frame": 351450222,
+      "message_type": 20,
+      "packet_id": "f8c4655e-8103-4236-9f6e-eea5ee405bb8",
+      "packet_sha256": "14cebe04fe509517780867dc98d6f5942fe832851a8bf526d353f16857776a7a",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "physical_destination_endpoint": "MASS-A",
+      "physical_source_endpoint": "MASS-B",
+      "route_generation": 0,
+      "slot": 0,
+      "state": "PLANNED",
+      "tdma_channel": 0,
+      "wire_source_station_id": 222222222
+     },
+     {
+      "child_paths": [
+       [
+        1,
+        "C6"
+       ]
+      ],
+      "fragment_index": "21-1",
+      "frame": 351450223,
+      "message_type": 21,
+      "packet_id": "853f7212-1a95-4aa5-a1b2-e2a0ff4c2c73",
+      "packet_sha256": "d00f7430355e9caa9230c3a9a2f3f4fdd6bc4943a5aeda95d6f2af1450d802ee",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "physical_destination_endpoint": "MASS-A",
+      "physical_source_endpoint": "MASS-B",
+      "route_generation": 0,
+      "slot": 0,
+      "state": "PLANNED",
+      "tdma_channel": 0,
+      "wire_source_station_id": 222222222
+     },
+     {
+      "child_paths": [
+       [
+        1,
+        "C6"
+       ]
+      ],
+      "fragment_index": "21-2",
+      "frame": 351450224,
+      "message_type": 21,
+      "packet_id": "4a25f6d2-ae33-4604-a5e9-a56714533ca0",
+      "packet_sha256": "5e3a528cbb7a66fcef59eda43ef3d20e79e6639dc4992b395225e842c3474ab0",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "physical_destination_endpoint": "MASS-A",
+      "physical_source_endpoint": "MASS-B",
+      "route_generation": 0,
+      "slot": 0,
+      "state": "PLANNED",
+      "tdma_channel": 0,
+      "wire_source_station_id": 222222222
+     },
+     {
+      "child_paths": [
+       [
+        1,
+        "C6"
+       ]
+      ],
+      "fragment_index": "22",
+      "frame": 351450225,
+      "message_type": 22,
+      "packet_id": "edda67bc-bf10-4750-8460-35be59262245",
+      "packet_sha256": "2e9c1f9498191cb1c2fcc9ed7706ebcc652460ea0581504016f78216027907dd",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "physical_destination_endpoint": "MASS-A",
+      "physical_source_endpoint": "MASS-B",
+      "route_generation": 0,
+      "slot": 0,
+      "state": "PLANNED",
+      "tdma_channel": 0,
+      "wire_source_station_id": 222222222
+     }
+    ],
+    "fragment_terminals": [
+     {
+      "device_hardware_tx_timestamp_ns": null,
+      "fragment_index": "20",
+      "frame": 351450222,
+      "message_type": 20,
+      "observed_at_monotonic_ns": 21742931264576,
+      "packet_id": "f8c4655e-8103-4236-9f6e-eea5ee405bb8",
+      "packet_sha256": "14cebe04fe509517780867dc98d6f5942fe832851a8bf526d353f16857776a7a",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "slot": 0,
+      "state": "TERMINAL",
+      "status": "OK",
+      "tdma_channel": 0,
+      "terminal_status": "PHY_TX_COMPLETED",
+      "timestamp_source": "NOT_OBSERVED"
+     },
+     {
+      "device_hardware_tx_timestamp_ns": null,
+      "fragment_index": "21-1",
+      "frame": 351450223,
+      "message_type": 21,
+      "observed_at_monotonic_ns": 21745331264576,
+      "packet_id": "853f7212-1a95-4aa5-a1b2-e2a0ff4c2c73",
+      "packet_sha256": "d00f7430355e9caa9230c3a9a2f3f4fdd6bc4943a5aeda95d6f2af1450d802ee",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "slot": 0,
+      "state": "TERMINAL",
+      "status": "OK",
+      "tdma_channel": 0,
+      "terminal_status": "PHY_TX_COMPLETED",
+      "timestamp_source": "NOT_OBSERVED"
+     },
+     {
+      "device_hardware_tx_timestamp_ns": null,
+      "fragment_index": "21-2",
+      "frame": 351450224,
+      "message_type": 21,
+      "observed_at_monotonic_ns": 21747731264576,
+      "packet_id": "4a25f6d2-ae33-4604-a5e9-a56714533ca0",
+      "packet_sha256": "5e3a528cbb7a66fcef59eda43ef3d20e79e6639dc4992b395225e842c3474ab0",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "slot": 0,
+      "state": "TERMINAL",
+      "status": "OK",
+      "tdma_channel": 0,
+      "terminal_status": "PHY_TX_COMPLETED",
+      "timestamp_source": "NOT_OBSERVED"
+     },
+     {
+      "device_hardware_tx_timestamp_ns": null,
+      "fragment_index": "22",
+      "frame": 351450225,
+      "message_type": 22,
+      "observed_at_monotonic_ns": 21750131264576,
+      "packet_id": "edda67bc-bf10-4750-8460-35be59262245",
+      "packet_sha256": "2e9c1f9498191cb1c2fcc9ed7706ebcc652460ea0581504016f78216027907dd",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "slot": 0,
+      "state": "TERMINAL",
+      "status": "OK",
+      "tdma_channel": 0,
+      "terminal_status": "PHY_TX_COMPLETED",
+      "timestamp_source": "NOT_OBSERVED"
+     }
+    ],
+    "pending_fragments": 0,
+    "phase": "REPLAY_A",
+    "raw_tx_terminal": {
+     "base_frame": 351450222,
+     "clock_generation": 3,
+     "clock_id": "stage4-utc",
+     "corpus_id": "A",
+     "endpoint_id": "MASS-B",
+     "event": "SCENARIO_TBB_SEQUENCE_TERMINAL",
+     "failed_fragment_index": null,
+     "fragment_terminals": [
+      {
+       "device_hardware_tx_timestamp_ns": null,
+       "fragment_index": "20",
+       "frame": 351450222,
+       "message_type": 20,
+       "observed_at_monotonic_ns": 21742931264576,
+       "packet_id": "f8c4655e-8103-4236-9f6e-eea5ee405bb8",
+       "packet_sha256": "14cebe04fe509517780867dc98d6f5942fe832851a8bf526d353f16857776a7a",
+       "physical_channel": "VDETER_UPPER_25_TEST",
+       "slot": 0,
+       "state": "TERMINAL",
+       "status": "OK",
+       "tdma_channel": 0,
+       "terminal_status": "PHY_TX_COMPLETED",
+       "timestamp_source": "NOT_OBSERVED"
+      },
+      {
+       "device_hardware_tx_timestamp_ns": null,
+       "fragment_index": "21-1",
+       "frame": 351450223,
+       "message_type": 21,
+       "observed_at_monotonic_ns": 21745331264576,
+       "packet_id": "853f7212-1a95-4aa5-a1b2-e2a0ff4c2c73",
+       "packet_sha256": "d00f7430355e9caa9230c3a9a2f3f4fdd6bc4943a5aeda95d6f2af1450d802ee",
+       "physical_channel": "VDETER_UPPER_25_TEST",
+       "slot": 0,
+       "state": "TERMINAL",
+       "status": "OK",
+       "tdma_channel": 0,
+       "terminal_status": "PHY_TX_COMPLETED",
+       "timestamp_source": "NOT_OBSERVED"
+      },
+      {
+       "device_hardware_tx_timestamp_ns": null,
+       "fragment_index": "21-2",
+       "frame": 351450224,
+       "message_type": 21,
+       "observed_at_monotonic_ns": 21747731264576,
+       "packet_id": "4a25f6d2-ae33-4604-a5e9-a56714533ca0",
+       "packet_sha256": "5e3a528cbb7a66fcef59eda43ef3d20e79e6639dc4992b395225e842c3474ab0",
+       "physical_channel": "VDETER_UPPER_25_TEST",
+       "slot": 0,
+       "state": "TERMINAL",
+       "status": "OK",
+       "tdma_channel": 0,
+       "terminal_status": "PHY_TX_COMPLETED",
+       "timestamp_source": "NOT_OBSERVED"
+      },
+      {
+       "device_hardware_tx_timestamp_ns": null,
+       "fragment_index": "22",
+       "frame": 351450225,
+       "message_type": 22,
+       "observed_at_monotonic_ns": 21750131264576,
+       "packet_id": "edda67bc-bf10-4750-8460-35be59262245",
+       "packet_sha256": "2e9c1f9498191cb1c2fcc9ed7706ebcc652460ea0581504016f78216027907dd",
+       "physical_channel": "VDETER_UPPER_25_TEST",
+       "slot": 0,
+       "state": "TERMINAL",
+       "status": "OK",
+       "tdma_channel": 0,
+       "terminal_status": "PHY_TX_COMPLETED",
+       "timestamp_source": "NOT_OBSERVED"
+      }
+     ],
+     "pending_fragments": 0,
+     "phase": "REPLAY_A",
+     "reason_code": null,
+     "sequence_sha256": "8fb0d9ad60ff835a0ef9b31223cb59c4ef226c34bc032b6c6fce1fc96f172822",
+     "sequence_terminal": "SEQUENCE_TX_COMPLETED",
+     "slot_map_digest": "bc255af07749f4b8232656876db77a2fdbbd6e77ee4902386623ecc880437404",
+     "tx_request_id": "46a60e17-ee51-4056-93ae-e13317f66770"
+    },
+    "sequence_sha256": "8fb0d9ad60ff835a0ef9b31223cb59c4ef226c34bc032b6c6fce1fc96f172822",
+    "sequence_terminal": "SEQUENCE_TX_COMPLETED",
+    "tx_request_id": "46a60e17-ee51-4056-93ae-e13317f66770"
+   },
+   {
+    "base_frame": 351450227,
+    "corpus_id": "B",
+    "endpoint_id": "ROC",
+    "fragment_plan": [
+     {
+      "child_paths": [
+       [
+        0,
+        "C1"
+       ],
+       [
+        1,
+        "C3"
+       ]
+      ],
+      "fragment_index": "20",
+      "frame": 351450227,
+      "message_type": 20,
+      "packet_id": "6a37bc38-18ce-4987-8727-c469f341710d",
+      "packet_sha256": "b8a02242a7a3e2d24c2eb954652ca2696cb5014d7ea62b163b732a3168c6d85e",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "physical_destination_endpoint": "BROADCAST",
+      "physical_source_endpoint": "ROC",
+      "route_generation": 0,
+      "slot": 0,
+      "state": "PLANNED",
+      "tdma_channel": 0,
+      "wire_source_station_id": 222222222
+     },
+     {
+      "child_paths": [
+       [
+        0,
+        "C1"
+       ],
+       [
+        1,
+        "C3"
+       ]
+      ],
+      "fragment_index": "21-1",
+      "frame": 351450228,
+      "message_type": 21,
+      "packet_id": "a7f8dca0-8f2c-42ff-ba9a-f85461d65879",
+      "packet_sha256": "6057388128aea6360bd10c3abe0f868d170b5e3cb1d896e843059b9abd6a6b8d",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "physical_destination_endpoint": "BROADCAST",
+      "physical_source_endpoint": "ROC",
+      "route_generation": 0,
+      "slot": 0,
+      "state": "PLANNED",
+      "tdma_channel": 0,
+      "wire_source_station_id": 222222222
+     },
+     {
+      "child_paths": [
+       [
+        0,
+        "C1"
+       ],
+       [
+        1,
+        "C3"
+       ]
+      ],
+      "fragment_index": "21-2",
+      "frame": 351450229,
+      "message_type": 21,
+      "packet_id": "d4f3346e-04b8-4368-8236-08944c3ae6aa",
+      "packet_sha256": "564d76765257fa622c5fafaed259acb57023f165f2ff7baf03b91184b0063f00",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "physical_destination_endpoint": "BROADCAST",
+      "physical_source_endpoint": "ROC",
+      "route_generation": 0,
+      "slot": 0,
+      "state": "PLANNED",
+      "tdma_channel": 0,
+      "wire_source_station_id": 222222222
+     },
+     {
+      "child_paths": [
+       [
+        0,
+        "C1"
+       ],
+       [
+        1,
+        "C3"
+       ]
+      ],
+      "fragment_index": "22",
+      "frame": 351450230,
+      "message_type": 22,
+      "packet_id": "19bc1dd7-6f5f-4462-aef2-7ae2f0d1cfc1",
+      "packet_sha256": "6e772fe0883332960af9861ae462a13acc69843d3eac3458388c316d3272634c",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "physical_destination_endpoint": "BROADCAST",
+      "physical_source_endpoint": "ROC",
+      "route_generation": 0,
+      "slot": 0,
+      "state": "PLANNED",
+      "tdma_channel": 0,
+      "wire_source_station_id": 222222222
+     }
+    ],
+    "fragment_terminals": [
+     {
+      "device_hardware_tx_timestamp_ns": null,
+      "fragment_index": "20",
+      "frame": 351450227,
+      "message_type": 20,
+      "observed_at_monotonic_ns": 21754931264576,
+      "packet_id": "6a37bc38-18ce-4987-8727-c469f341710d",
+      "packet_sha256": "b8a02242a7a3e2d24c2eb954652ca2696cb5014d7ea62b163b732a3168c6d85e",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "slot": 0,
+      "state": "TERMINAL",
+      "status": "OK",
+      "tdma_channel": 0,
+      "terminal_status": "PHY_TX_COMPLETED",
+      "timestamp_source": "NOT_OBSERVED"
+     },
+     {
+      "device_hardware_tx_timestamp_ns": null,
+      "fragment_index": "21-1",
+      "frame": 351450228,
+      "message_type": 21,
+      "observed_at_monotonic_ns": 21757331264576,
+      "packet_id": "a7f8dca0-8f2c-42ff-ba9a-f85461d65879",
+      "packet_sha256": "6057388128aea6360bd10c3abe0f868d170b5e3cb1d896e843059b9abd6a6b8d",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "slot": 0,
+      "state": "TERMINAL",
+      "status": "OK",
+      "tdma_channel": 0,
+      "terminal_status": "PHY_TX_COMPLETED",
+      "timestamp_source": "NOT_OBSERVED"
+     },
+     {
+      "device_hardware_tx_timestamp_ns": null,
+      "fragment_index": "21-2",
+      "frame": 351450229,
+      "message_type": 21,
+      "observed_at_monotonic_ns": 21759731264576,
+      "packet_id": "d4f3346e-04b8-4368-8236-08944c3ae6aa",
+      "packet_sha256": "564d76765257fa622c5fafaed259acb57023f165f2ff7baf03b91184b0063f00",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "slot": 0,
+      "state": "TERMINAL",
+      "status": "OK",
+      "tdma_channel": 0,
+      "terminal_status": "PHY_TX_COMPLETED",
+      "timestamp_source": "NOT_OBSERVED"
+     },
+     {
+      "device_hardware_tx_timestamp_ns": null,
+      "fragment_index": "22",
+      "frame": 351450230,
+      "message_type": 22,
+      "observed_at_monotonic_ns": 21762131264576,
+      "packet_id": "19bc1dd7-6f5f-4462-aef2-7ae2f0d1cfc1",
+      "packet_sha256": "6e772fe0883332960af9861ae462a13acc69843d3eac3458388c316d3272634c",
+      "physical_channel": "VDETER_UPPER_25_TEST",
+      "slot": 0,
+      "state": "TERMINAL",
+      "status": "OK",
+      "tdma_channel": 0,
+      "terminal_status": "PHY_TX_COMPLETED",
+      "timestamp_source": "NOT_OBSERVED"
+     }
+    ],
+    "pending_fragments": 0,
+    "phase": "RECOVERY_B",
+    "raw_tx_terminal": {
+     "base_frame": 351450227,
+     "clock_generation": 3,
+     "clock_id": "stage4-utc",
+     "corpus_id": "B",
+     "endpoint_id": "ROC",
+     "event": "SCENARIO_TBB_SEQUENCE_TERMINAL",
+     "failed_fragment_index": null,
+     "fragment_terminals": [
+      {
+       "device_hardware_tx_timestamp_ns": null,
+       "fragment_index": "20",
+       "frame": 351450227,
+       "message_type": 20,
+       "observed_at_monotonic_ns": 21754931264576,
+       "packet_id": "6a37bc38-18ce-4987-8727-c469f341710d",
+       "packet_sha256": "b8a02242a7a3e2d24c2eb954652ca2696cb5014d7ea62b163b732a3168c6d85e",
+       "physical_channel": "VDETER_UPPER_25_TEST",
+       "slot": 0,
+       "state": "TERMINAL",
+       "status": "OK",
+       "tdma_channel": 0,
+       "terminal_status": "PHY_TX_COMPLETED",
+       "timestamp_source": "NOT_OBSERVED"
+      },
+      {
+       "device_hardware_tx_timestamp_ns": null,
+       "fragment_index": "21-1",
+       "frame": 351450228,
+       "message_type": 21,
+       "observed_at_monotonic_ns": 21757331264576,
+       "packet_id": "a7f8dca0-8f2c-42ff-ba9a-f85461d65879",
+       "packet_sha256": "6057388128aea6360bd10c3abe0f868d170b5e3cb1d896e843059b9abd6a6b8d",
+       "physical_channel": "VDETER_UPPER_25_TEST",
+       "slot": 0,
+       "state": "TERMINAL",
+       "status": "OK",
+       "tdma_channel": 0,
+       "terminal_status": "PHY_TX_COMPLETED",
+       "timestamp_source": "NOT_OBSERVED"
+      },
+      {
+       "device_hardware_tx_timestamp_ns": null,
+       "fragment_index": "21-2",
+       "frame": 351450229,
+       "message_type": 21,
+       "observed_at_monotonic_ns": 21759731264576,
+       "packet_id": "d4f3346e-04b8-4368-8236-08944c3ae6aa",
+       "packet_sha256": "564d76765257fa622c5fafaed259acb57023f165f2ff7baf03b91184b0063f00",
+       "physical_channel": "VDETER_UPPER_25_TEST",
+       "slot": 0,
+       "state": "TERMINAL",
+       "status": "OK",
+       "tdma_channel": 0,
+       "terminal_status": "PHY_TX_COMPLETED",
+       "timestamp_source": "NOT_OBSERVED"
+      },
+      {
+       "device_hardware_tx_timestamp_ns": null,
+       "fragment_index": "22",
+       "frame": 351450230,
+       "message_type": 22,
+       "observed_at_monotonic_ns": 21762131264576,
+       "packet_id": "19bc1dd7-6f5f-4462-aef2-7ae2f0d1cfc1",
+       "packet_sha256": "6e772fe0883332960af9861ae462a13acc69843d3eac3458388c316d3272634c",
+       "physical_channel": "VDETER_UPPER_25_TEST",
+       "slot": 0,
+       "state": "TERMINAL",
+       "status": "OK",
+       "tdma_channel": 0,
+       "terminal_status": "PHY_TX_COMPLETED",
+       "timestamp_source": "NOT_OBSERVED"
+      }
+     ],
+     "pending_fragments": 0,
+     "phase": "RECOVERY_B",
+     "reason_code": null,
+     "sequence_sha256": "9f8f40ede93d72c35240ffe2ed6ea7a75cc02b4bb30d6760331ff461cbb8c5df",
+     "sequence_terminal": "SEQUENCE_TX_COMPLETED",
+     "slot_map_digest": "bc255af07749f4b8232656876db77a2fdbbd6e77ee4902386623ecc880437404",
+     "tx_request_id": "b95e09db-8a3a-4867-b49e-abe81324c35e"
+    },
+    "sequence_sha256": "9f8f40ede93d72c35240ffe2ed6ea7a75cc02b4bb30d6760331ff461cbb8c5df",
+    "sequence_terminal": "SEQUENCE_TX_COMPLETED",
+    "tx_request_id": "b95e09db-8a3a-4867-b49e-abe81324c35e"
+   }
+  ],
+  "unattributed_rf_events": [
+   {
+    "event": "SCENARIO_TBB_BROADCASTER_TX",
+    "reason_code": "UNATTRIBUTED_RF_EVENT",
+    "record": {
+     "bridge_generation": null,
+     "broadcast_state": "RUNNING",
+     "endpoint_id": "ROC",
+     "event": "SCENARIO_TBB_BROADCASTER_TX",
+     "fragments_transmitted": 8,
+     "fragments_transmitted_before": 7,
+     "last_completed_sequence_sha256": null,
+     "observed_at_monotonic_ns": 21707257545775,
+     "pending_tx": 1,
+     "run_id": "run-tbb-pb",
+     "session_generation": 1
+    }
+   }
+  ],
+  "workload_result": {
+   "precondition": null,
+   "precondition_reused": false,
+   "result": {
+    "reason": null,
+    "scenario_id": "SC-VDE-006",
+    "status": "PASS",
+    "steps": []
+   }
+  }
+ },
+ "run_id": "run-tbb-pb",
+ "scenario_id": "SC-VDE-006-TBB-REPLAY",
+ "spec_sha256": "5d2784e435097c625be8fb802b42cce8ecac42df566804a5450776a3a9f8a1ce"
+}

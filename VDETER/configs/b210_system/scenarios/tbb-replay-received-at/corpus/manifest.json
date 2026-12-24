@@ -1,0 +1,119 @@
+{
+ "artifact_type": "VDETER_TBB_REPLAY_CORPUS_V1",
+ "control_station_id": 7,
+ "corpora": [
+  {
+   "absolute_start_utc_seconds": 1790380800,
+   "bulletin_board_version": 1,
+   "corpus_id": "A",
+   "fragments": [
+    {
+     "fragment_index": "20",
+     "link_id": 11,
+     "message_type": 20,
+     "packet_length": 54,
+     "physical_channel": "UPPER",
+     "relpath": "configs/b210_system/scenarios/tbb-replay-received-at/corpus/A-20.bin",
+     "sha256": "800e2b3e967ea0e2b82a029a9de73b36826c246e05c9f28d13b227f9d2b869b2"
+    },
+    {
+     "fragment_index": "21-1",
+     "link_id": 11,
+     "message_type": 21,
+     "packet_length": 54,
+     "physical_channel": "UPPER",
+     "relpath": "configs/b210_system/scenarios/tbb-replay-received-at/corpus/A-21-1.bin",
+     "sha256": "d00f7430355e9caa9230c3a9a2f3f4fdd6bc4943a5aeda95d6f2af1450d802ee"
+    },
+    {
+     "fragment_index": "21-2",
+     "link_id": 11,
+     "message_type": 21,
+     "packet_length": 54,
+     "physical_channel": "UPPER",
+     "relpath": "configs/b210_system/scenarios/tbb-replay-received-at/corpus/A-21-2.bin",
+     "sha256": "32be4c68daa1ec133fd5f802745ab56a7fe9dc082882afbe2448b1a03b300067"
+    },
+    {
+     "fragment_index": "22",
+     "link_id": 11,
+     "message_type": 22,
+     "packet_length": 54,
+     "physical_channel": "UPPER",
+     "relpath": "configs/b210_system/scenarios/tbb-replay-received-at/corpus/A-22.bin",
+     "sha256": "67526c493be5d820ff04986bd8ab323ff0b69db85718848895e52be4dd7e23b0"
+    }
+   ],
+   "priority": 0,
+   "semantic_fingerprint": "bea69c6ca00e734721cddb9df677f7b522ec8e46b5f01736edc80017171ce5e0",
+   "semantic_fixture_id": "VDETER_WIDEBAND_100_TBB_V3",
+   "sequence_sha256": "8fb0d9ad60ff835a0ef9b31223cb59c4ef226c34bc032b6c6fce1fc96f172822",
+   "valid_from_utc_seconds": 1790380800,
+   "valid_until_utc_seconds": 1790553600,
+   "wire_start_time": 843696000
+  },
+  {
+   "absolute_start_utc_seconds": 1790435224,
+   "bulletin_board_version": 2,
+   "corpus_id": "B",
+   "fragments": [
+    {
+     "fragment_index": "20",
+     "link_id": 11,
+     "message_type": 20,
+     "packet_length": 54,
+     "physical_channel": "UPPER",
+     "relpath": "configs/b210_system/scenarios/tbb-replay-received-at/corpus/B-20.bin",
+     "sha256": "862a693508ec8018a9c8368b45289db0e4e2ffb326ffaf97a6b8d54bf007eb61"
+    },
+    {
+     "fragment_index": "21-1",
+     "link_id": 11,
+     "message_type": 21,
+     "packet_length": 54,
+     "physical_channel": "UPPER",
+     "relpath": "configs/b210_system/scenarios/tbb-replay-received-at/corpus/B-21-1.bin",
+     "sha256": "6057388128aea6360bd10c3abe0f868d170b5e3cb1d896e843059b9abd6a6b8d"
+    },
+    {
+     "fragment_index": "21-2",
+     "link_id": 11,
+     "message_type": 21,
+     "packet_length": 54,
+     "physical_channel": "UPPER",
+     "relpath": "configs/b210_system/scenarios/tbb-replay-received-at/corpus/B-21-2.bin",
+     "sha256": "b07a129736a35b727aab7d2096dd6ace94c040d69d8dfddc08f2ff4a032a15e4"
+    },
+    {
+     "fragment_index": "22",
+     "link_id": 11,
+     "message_type": 22,
+     "packet_length": 54,
+     "physical_channel": "UPPER",
+     "relpath": "configs/b210_system/scenarios/tbb-replay-received-at/corpus/B-22.bin",
+     "sha256": "e59dbca52cdcd774d0ada4a065cdc1ffd44da6b6d254f8e0be04d46286c0735a"
+    }
+   ],
+   "priority": 0,
+   "semantic_fingerprint": "53c13d376ca7bdfb28b2eea777486612f5b9c3d6bd67a3837263b5c988343ff3",
+   "semantic_fixture_id": "VDETER_WIDEBAND_100_TBB_V3",
+   "sequence_sha256": "9f8f40ede93d72c35240ffe2ed6ea7a75cc02b4bb30d6760331ff461cbb8c5df",
+   "valid_from_utc_seconds": 1790435224,
+   "valid_until_utc_seconds": 1790608024,
+   "wire_start_time": 843750424
+  }
+ ],
+ "generated_utc": "2026-09-26T15:07:04Z",
+ "generator_commit": "",
+ "generator_tool": "VDETER/tools/tbb_replay_corpus.py",
+ "provisioned_fingerprint": "cba4a77be8a1",
+ "selection_policy": "received_at",
+ "signer_certificate_sha256": "04c7be9b562b1573bc7fd2f6aa58cafe7cd6889f625d43a28383eaef5e87d7bf",
+ "slot_map_digest": "d9c408e520a5dc455bc16c96faaf85850ab8c06a83b3caa376da0a2b0677b62a",
+ "slot_map_identical": true,
+ "source_station_id": 222222222,
+ "t_prep_raw_utc_nanoseconds": 1790435224985267719,
+ "t_prep_unix_seconds": 1790435224,
+ "trusted_clock_generation": 0,
+ "trusted_clock_id": "host.utc.time_ns"
+}

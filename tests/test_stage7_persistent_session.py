@@ -1,0 +1,479 @@
+"""coordinator persistent session phase·workload 격리·계측 계약 시험 (RF 없음).
+
+증명하는 것 (§14)
+  session lifecycle : START/STOP proxy·admission·gate 디렉터리 결선 (source 계약)
+  application 격리   : workload마다 새 controller/agent/TrustStore, event
+                      baseline 분리, step/scenario ID namespace 분리
+  계측              : 계측 유무가 판정을 바꾸지 않음, ID 결속, 비밀 미기록
+  qualification 불변: session 경로가 CFO/gain/raw-PHY를 발행하지 않음
+"""
+
+from __future__ import annotations
+
+import ast
+import io
+import json
+import os
+import sys
+import tempfile
+
+_REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if _REPO not in sys.path:
+    sys.path.insert(0, _REPO)
+
+from common.textout import ensure_utf8_output
+
+ensure_utf8_output()
+
+import apps.scenario_runner as runner
+import apps.service_run as service_run
+import apps.service_trace as service_trace
+
+COORDINATOR = os.path.join(_REPO, "VDETER", "apps", "coordinator_main.py")
+CONTROLLER = os.path.join(_REPO, "apps", "mass_roc_workload_controller.py")
+
+
+# ---------------------------------------------------------------- 계측 모듈
+
+def test_trace_binds_ids_and_buffers():
+    with tempfile.TemporaryDirectory() as tmp:
+        path = os.path.join(tmp, "t.jsonl")
+        trace = service_trace.TraceWriter(path, session_id="s1", workload_id="w1")
+        trace.state("NEW")
+        trace.emit("submit", transfer_id="abc")
+        assert not os.path.exists(path), "flush 전에 파일을 쓰면 안 된다"
+        trace.flush()
+        records = service_trace.read_trace(path)
+        assert [r["event"] for r in records] == ["state", "submit"]
+        for record in records:
+            assert record["session_id"] == "s1" and record["workload_id"] == "w1"
+            assert "t_monotonic_s" in record and "t_utc" in record
+            assert record["seq"] >= 1
+
+
+def test_trace_scrubs_secrets():
+    with tempfile.TemporaryDirectory() as tmp:
+        path = os.path.join(tmp, "t.jsonl")
+        trace = service_trace.TraceWriter(path, session_id="s1")
+        trace.emit("x", private_key_sha256="a" * 64, token="t",
+                   pem="-----BEGIN EC PRIVATE KEY-----\nabc\n",
+                   nested={"password": "p", "ok": 1})
+        trace.flush()
+        text = open(path, encoding="utf-8").read()
+        assert "BEGIN EC PRIVATE KEY" not in text
+        assert "a" * 64 not in text
+        assert "<redacted>" in text
+        record = service_trace.read_trace(path)[0]
+        assert record["nested"]["ok"] == 1
+
+
+def test_trace_diagnostic_level_gated():
+    with tempfile.TemporaryDirectory() as tmp:
+        quiet = service_trace.TraceWriter(os.path.join(tmp, "q.jsonl"),
+                                         session_id="s", diagnostics=False)
+        loud = service_trace.TraceWriter(os.path.join(tmp, "l.jsonl"),
+                                        session_id="s", diagnostics=True)
+        for trace in (quiet, loud):
+            trace.emit("normal")
+            trace.emit("deep", detail_level="diagnostic")
+            trace.flush()
+        assert len(service_trace.read_trace(os.path.join(tmp, "q.jsonl"))) == 1
+        assert len(service_trace.read_trace(os.path.join(tmp, "l.jsonl"))) == 2
+
+
+def test_null_trace_is_inert():
+    trace = service_trace.NullTrace()
+    trace.state("NEW")
+    trace.emit("x", a=1)
+    trace.flush()
+    trace.close()
+
+
+# --------------------------------------------------- application 격리 (source)
+
+def _controller_source():
+    with io.open(CONTROLLER, encoding="utf-8") as handle:
+        return handle.read()
+
+
+def test_workload_namespaces_step_and_scenario_ids():
+    source = _controller_source()
+    assert 'scenario_id=f"mass-roc:{self._workload_id}"' in source
+    assert 'step_id=f"{self._workload_id}/{step_id}"' in source
+
+
+def test_event_log_supports_baseline_isolation():
+    from apps.mass_roc_workload_controller import EventLog
+    with tempfile.TemporaryDirectory() as tmp:
+        events_dir = os.path.join(tmp, "service_events")
+        os.makedirs(events_dir)
+        path = os.path.join(events_dir, "MASS-A.jsonl")
+        with open(path, "w", encoding="utf-8") as handle:
+            handle.write(json.dumps({"event_type": "DATA_RECEIVED",
+                                     "payload_sha256": "old"}) + "\n")
+        # baseline 없이 읽으면 이전 event가 보인다.
+        first = EventLog(tmp, events_dir=events_dir)
+        first.poll()
+        assert len(first.records["MASS-A"]) == 1
+        # baseline을 잡으면 이전 event는 보이지 않는다.
+        second = EventLog(tmp, events_dir=events_dir, start_at_end=True)
+        second.poll()
+        assert second.records["MASS-A"] == [], "stale event가 섞였다"
+        assert second.baseline["MASS-A"] > 0
+        with open(path, "a", encoding="utf-8") as handle:
+            handle.write(json.dumps({"event_type": "DATA_RECEIVED",
+                                     "payload_sha256": "new"}) + "\n")
+        second.poll()
+        assert [r["payload_sha256"] for r in second.records["MASS-A"]] == ["new"]
+
+
+def test_controller_session_lifecycle_skips_start_stop():
+    source = _controller_source()
+    tree = ast.parse(source)
+    main = next(n for n in tree.body
+                if isinstance(n, ast.FunctionDef) and n.name == "main")
+    body = ast.unparse(main)
+    assert "session_owned = arguments.lifecycle == 'session'" in body
+    assert "if not session_owned:" in body, "session lifecycle에서 STOP을 건너뛰지 않는다"
+    assert "_own_endpoint_lifecycle_start" in body
+    # workload child는 새 agent/TrustStore를 만든다 (공유 금지).
+    assert "_default_agents" in source
+
+
+def test_scenarios_create_fresh_application_state():
+    """005/006/001이 매 실행 새 agent·TrustStore를 만든다 (source 계약)."""
+    source = _controller_source()
+    tree = ast.parse(source)
+    controller = next(n for n in tree.body
+                      if isinstance(n, ast.ClassDef)
+                      and n.name == "MassRocScenarioController")
+    methods = {n.name: ast.unparse(n) for n in controller.body
+               if isinstance(n, ast.FunctionDef)}
+    assert "_default_agents()" in methods["run_sc_vde_005"]
+    assert "_default_agents()" in methods["run_sc_vde_006"]
+    assert "TrustStore()" in methods["run_sc_vde_001"]
+    # 006 standalone은 같은 child 안에서 자체 precondition을 만든다.
+    assert "run_sc_vde_005" in methods["run_sc_vde_006"]
+
+
+# ------------------------------------------------ qualification 불변 (session)
+
+def test_session_phase_issues_no_qualification_commands():
+    with io.open(COORDINATOR, encoding="utf-8") as handle:
+        tree = ast.parse(handle.read())
+    session_fn = next(n for n in tree.body
+                      if isinstance(n, ast.FunctionDef)
+                      and n.name == "run_mass_roc_session")
+    barriers = [n.args[0].value for n in ast.walk(session_fn)
+                if isinstance(n, ast.Call) and isinstance(n.func, ast.Attribute)
+                and n.func.attr == "run_barrier" and n.args
+                and isinstance(n.args[0], ast.Constant)]
+    assert "start_cfo" not in barriers
+    assert "calibrate_rf" not in barriers
+    assert "acquire_host_time" in barriers
+    assert "validate_rf_time" in barriers
+    assert "stop" in barriers
+    # docstring은 "무엇을 하지 않는지"를 설명하므로 금지어 검사에서 뺀다.
+    statements = list(session_fn.body)
+    if (statements and isinstance(statements[0], ast.Expr)
+            and isinstance(statements[0].value, ast.Constant)
+            and isinstance(statements[0].value.value, str)):
+        statements = statements[1:]
+    body = "\n".join(ast.unparse(node) for node in statements)
+    assert "_run_rf_qualification" not in body
+    assert "write_rr_evidence" not in body
+    assert "research_ready" not in body
+    assert "STAGE7_OPERATIONAL_SERVICE_SESSION_RESULT_V1" in body
+
+
+def test_session_phase_requires_full_c1_c6_and_rejects_empty_summary():
+    with io.open(COORDINATOR, encoding="utf-8") as handle:
+        source = handle.read()
+    assert "SERVICE_RF_TIME_PATHS = P2_PATHS" in source
+    assert 'SERVICE_RF_TIME_PAIRS = ("RA", "RB", "AB")' in source
+    # all([]) 공허참 방지: required path set을 명시 검사한다.
+    assert "PRE_CORRECTION summary 누락" in source
+    assert "POST_CORRECTION summary 누락" in source
+
+
+def _lifecycle_step(lifecycle, outcomes, gate=True):
+    """`_run_session_lifecycle_step`을 실제 어댑터 없이 구동한다."""
+    import apps.mass_roc_workload_controller as controller_module
+    from apps.service_trace import NullTrace
+
+    calls = []
+
+    def invoke_fixture(endpoint_id, operation, relpath, step_id):
+        calls.append((endpoint_id, operation, relpath))
+        return outcomes.get(endpoint_id, True), {"call_outcome": "OK"}
+
+    with tempfile.TemporaryDirectory() as gate_dir:
+        if gate:
+            open(os.path.join(gate_dir, "admission_open"), "w").close()
+        rc = controller_module._run_session_lifecycle_step(
+            lifecycle, invoke_fixture, gate_dir, NullTrace())
+    return rc, calls
+
+
+def test_session_start_proxy_calls_start_on_all_endpoints():
+    """session 소유 모델에서도 endpoint START는 반드시 호출된다.
+
+    이 호출이 빠지면 endpoint가 service-start intent를 남기지 않아
+    coordinator가 30s intent cutoff에서 죽는다 (phase-g-session 실측).
+    """
+    rc, calls = _lifecycle_step("session-start", {})
+    assert rc == 0
+    assert sorted(c[0] for c in calls) == ["MASS-A", "MASS-B", "ROC"]
+    assert {c[1] for c in calls} == {"START"}
+    # endpoint별 고유 START fixture를 쓴다 (공유 fixture 금지).
+    assert len({c[2] for c in calls}) == 3
+
+
+def test_session_stop_proxy_calls_stop_on_all_endpoints():
+    rc, calls = _lifecycle_step("session-stop", {})
+    assert rc == 0
+    assert {c[1] for c in calls} == {"STOP"}
+    assert sorted(c[0] for c in calls) == ["MASS-A", "MASS-B", "ROC"]
+
+
+def test_session_start_proxy_fails_closed_on_partial_start():
+    rc, _ = _lifecycle_step("session-start", {"MASS-B": False})
+    assert rc == 1, "일부 endpoint START 실패가 성공으로 보고됐다"
+
+
+def test_session_lifecycle_proxy_runs_no_scenario():
+    """대행은 시나리오를 실행하지 않는다 — application state를 만들지 않는다."""
+    source = io.open(os.path.join(_REPO, "apps",
+                                  "mass_roc_workload_controller.py"),
+                     encoding="utf-8").read()
+    tree = ast.parse(source)
+    node = next(n for n in tree.body if isinstance(n, ast.FunctionDef)
+                and n.name == "_run_session_lifecycle_step")
+    called = {c.func.id for c in ast.walk(node)
+              if isinstance(c, ast.Call) and isinstance(c.func, ast.Name)}
+    assert "run_scenarios" not in called
+
+
+def test_session_phase_spawns_start_proxy_before_admission():
+    """coordinator session phase가 START 대행을 admission 전에 띄우는지."""
+    source = io.open(os.path.join(_REPO, "VDETER", "apps",
+                                  "coordinator_main.py"),
+                     encoding="utf-8").read()
+    tree = ast.parse(source)
+    node = next(n for n in tree.body if isinstance(n, ast.FunctionDef)
+                and n.name == "run_mass_roc_session")
+    body = ast.unparse(node)
+    spawn_at = body.index("_spawn_session_lifecycle('session-start'")
+    admission_at = body.index("open_service_admission()")
+    intent_at = body.index("service-start intent cutoff")
+    assert spawn_at < admission_at < intent_at, (
+        "START 대행이 admission·intent 대기보다 먼저 spawn되지 않는다")
+    # publish 이후 회수하고, rc가 0이 아니면 session을 실패시킨다.
+    assert "endpoint START 실패" in body
+    assert "_spawn_session_lifecycle('session-stop'" in body
+
+
+def test_session_lifecycle_proxy_watches_session_gate_dir():
+    """대행은 자기 run-root가 아니라 **session run-root**의 gate를 본다.
+
+    대행의 run-root는 <run_root>/lifecycle/<단계>다. gate를 run-root 기준으로
+    찾으면 열리지 않는 경로를 기다리다 30s intent 창을 놓친다
+    (case-35 실측).
+    """
+    source = io.open(os.path.join(_REPO, "VDETER", "apps",
+                                  "coordinator_main.py"),
+                     encoding="utf-8").read()
+    tree = ast.parse(source)
+    node = next(n for n in tree.body if isinstance(n, ast.FunctionDef)
+                and n.name == "_spawn_session_lifecycle")
+    body = ast.unparse(node)
+    assert "'--gate-dir'" in body
+    assert "os.path.join(run_root, 'controller_gate')" in body
+    # 대행 run-root는 별도 하위 경로여야 한다 (session artifact와 섞이지 않게).
+    assert "'lifecycle'" in body
+
+
+def test_controller_gate_dir_override_is_honoured():
+    """--gate-dir가 주어지면 run-root 기준 기본값을 덮어쓴다."""
+    import apps.mass_roc_workload_controller as controller_module
+
+    source = io.open(os.path.join(_REPO, "apps",
+                                  "mass_roc_workload_controller.py"),
+                     encoding="utf-8").read()
+    assert "arguments.gate_dir or os.path.join" in source
+    parser_source = ast.parse(source)
+    main_node = next(n for n in parser_source.body
+                     if isinstance(n, ast.FunctionDef) and n.name == "main")
+    assert "'--gate-dir'" in ast.unparse(main_node)
+    assert hasattr(controller_module, "_run_session_lifecycle_step")
+
+
+def _session_phase_source():
+    source = io.open(os.path.join(_REPO, "VDETER", "apps",
+                                  "coordinator_main.py"),
+                     encoding="utf-8").read()
+    tree = ast.parse(source)
+    node = next(n for n in tree.body if isinstance(n, ast.FunctionDef)
+                and n.name == "run_mass_roc_session")
+    return ast.unparse(node)
+
+
+def test_coordinator_session_phase_is_instrumented():
+    """coordinator session phase가 구조화 계측을 남긴다.
+
+    이 계층에 계측이 없어서 gate 경로 결함을 잡는 데 RF 실행 세 번이 들었다.
+    """
+    body = _session_phase_source()
+    for event in ("session_phase_begin", "admission_open", "intent_wait",
+                  "intent_failed", "intents_complete", "tbb_wait",
+                  "tbb_failed", "service_published", "lifecycle_proxy_reaped",
+                  "workload_child_spawn", "workload_result",
+                  "session_exception", "session_closed"):
+        assert f"'{event}'" in body, f"{event} 계측 누락"
+
+
+def test_intent_diagnostics_name_the_missing_endpoints():
+    """intent 실패 계측은 '누가 intent를 남기지 않았는가'를 담아야 한다."""
+    body = _session_phase_source()
+    assert "intent_ledger_snapshot()" in body
+    assert "intents_recorded" in body and "intents_expected" in body
+    # 대행 생사와 gate 존재 여부가 같이 찍혀야 원인이 한 줄로 갈린다.
+    assert "proxy_alive" in body and "gate_exists" in body
+
+
+def test_tbb_diagnostics_name_the_stalled_endpoints():
+    """pilot 실패(ROC만 TBB_ACTIVE)를 구분할 수 있어야 한다."""
+    body = _session_phase_source()
+    assert "tbb_ledger_snapshot()" in body
+    assert "tbb_active" in body and "tbb_expected" in body
+
+
+def test_instrumentation_never_fails_the_session():
+    """계측 오류가 판정을 바꾸면 안 된다 (fail-open)."""
+    body = _session_phase_source()
+    assert "def emit(" in body
+    # emit은 예외를 삼킨다.
+    emit_block = body[body.index("def emit("):body.index("def mark(")]
+    assert "except Exception" in emit_block and "pass" in emit_block
+
+
+def test_instrumentation_absent_from_frozen_layers():
+    """RF·PHY·timing 계층에는 계측을 넣지 않는다."""
+    forbidden = [
+        os.path.join(_REPO, "VDETER", "apps", "endpoint_launcher.py"),
+        os.path.join(_REPO, "VDETER", "src", "vdeter", "b210_system", "rf_time.py"),
+    ]
+    for path in forbidden:
+        text = io.open(path, encoding="utf-8").read()
+        assert "service_trace" not in text and "TraceWriter" not in text, path
+    # _run_rf_qualification 본문에도 계측이 없어야 한다.
+    source = io.open(os.path.join(_REPO, "VDETER", "apps",
+                                  "coordinator_main.py"),
+                     encoding="utf-8").read()
+    tree = ast.parse(source)
+    node = next(n for n in tree.body if isinstance(n, ast.FunctionDef)
+                and n.name == "_run_rf_qualification")
+    assert "emit(" not in ast.unparse(node)
+
+
+def test_session_deadline_covers_bringup_plus_workloads():
+    """세션 절대 시한이 bring-up을 덮고도 workload 예산을 남겨야 한다.
+
+    PhaseGuard deadline은 진행이 있어도 갱신되지 않는 절대 시각이다. idle
+    상한(45분)을 그대로 쓰면 bring-up 실측 1715s를 빼고 16분만 남는다.
+    """
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location(
+        "_coord_for_test",
+        os.path.join(_REPO, "VDETER", "apps", "coordinator_main.py"))
+    source = io.open(spec.origin, encoding="utf-8").read()
+    tree = ast.parse(source)
+    constants = {}
+    for node in tree.body:
+        if isinstance(node, ast.Assign) and isinstance(node.targets[0], ast.Name):
+            name = node.targets[0].id
+            if name in ("SESSION_DEADLINE_S", "SESSION_IDLE_TIMEOUT_S"):
+                constants[name] = eval(ast.unparse(node.value))  # noqa: S307
+
+    # FIXED_MEASUREMENT 4시간 session (scenario_result_and_repeat_spec v1.3 §8.10 승인값).
+    assert constants["SESSION_DEADLINE_S"] == 4 * 60 * 60, "승인값 4시간"
+    # 두 개념이 분리돼야 한다 — 같으면 회귀.
+    assert constants["SESSION_DEADLINE_S"] != constants["SESSION_IDLE_TIMEOUT_S"]
+    # 실측 최장 bring-up(1715s) + workload 4개(각 900s 상한) + 종료 여유.
+    assert constants["SESSION_DEADLINE_S"] >= 1715 + 4 * 900 + 600
+
+    node = next(n for n in tree.body if isinstance(n, ast.FunctionDef)
+                and n.name == "run_mass_roc_session")
+    body = ast.unparse(node)
+    assert "deadline_s=SESSION_DEADLINE_S" in body
+    assert "stall_s=SESSION_IDLE_TIMEOUT_S" in body
+
+
+def test_workload_timeout_unchanged():
+    """workload 하나당 시한은 승인대로 900초를 유지한다."""
+    from apps.standalone.local_session import WORKLOAD_TIMEOUT_S
+
+    assert WORKLOAD_TIMEOUT_S == 900.0
+
+
+def test_pump_gate_covers_every_service_state():
+    """펌프 게이트가 서비스 구간 상태를 하나도 빠뜨리지 않아야 한다.
+
+    TBB_ACTIVE 누락이 자기 교착을 만들었다: ROC가 self-activation으로 그
+    상태에 들어가는 순간 자기 펌프가 멈춰 TBB 방송이 끊기고, MASS는 획득할
+    대상을 잃는다 (case-42, ROC rx-gate 0줄).
+    RF qualification 구간(CONFIGURED·CFO_*·RF_GAIN_* 등)은 계속 제외돼야
+    한다. 이 조건은 rr-p1 회귀를 방지한다.
+    """
+    source = io.open(os.path.join(_REPO, "VDETER", "apps",
+                                  "endpoint_launcher.py"),
+                     encoding="utf-8").read()
+    marker = "_PUMP_ACTIVE_STATES = ("
+    body = source[source.index(marker):]
+    gate = set(eval(body[body.index("("):body.index(")") + 1]))  # noqa: S307
+
+    for state in ("SERVICE_ADMISSION_READY", "SERVICE_START_STAGED",
+                  "TBB_ACTIVE", "RUNNING"):
+        assert state in gate, f"서비스 상태 {state}가 펌프 게이트에서 빠졌다"
+    # qualification 사다리 상태는 여전히 제외 — 넣으면 B210 경합이 되살아난다.
+    for state in ("CONFIGURED", "RX_READY", "ARMED"):
+        assert state not in gate, f"qualification 상태 {state}가 게이트에 들어왔다"
+    assert not any(s.startswith(("CFO_", "RF_GAIN_", "HOST_TIME_")) for s in gate)
+
+
+def test_session_cleanup_measured_after_launcher_teardown():
+    """cleanup 계측은 launcher를 내린 뒤여야 한다 (worker 3 오보고 회귀 방지)."""
+    source = io.open(os.path.join(_REPO, "VDETER", "apps",
+                                  "coordinator_main.py"),
+                     encoding="utf-8").read()
+    tree = ast.parse(source)
+    node = next(n for n in tree.body if isinstance(n, ast.FunctionDef)
+                and n.name == "run_mass_roc_session")
+    body = ast.unparse(node)
+    # 3-3 이후 teardown 은 공통 마감시각 관찰 뒤 **남은 것만** 강제 종료한다.
+    # 계측 순서 계약은 그대로다: launcher 를 내린 뒤에 worker 수를 재야 한다.
+    teardown_at = body.index("_await_launcher_exits(")
+    terminate_at = body.index("_terminate_process_bounded(")
+    workers_at = body.index("'workers_after_stop'")
+    assert teardown_at < workers_at, (
+        "launcher 종료를 관찰하기 전에 worker 수를 재고 있다")
+    assert terminate_at < workers_at, (
+        "launcher teardown 전에 worker 수를 재고 있다")
+
+
+def test_legacy_paths_unchanged():
+    """direct 단일 시나리오 계약은 그대로이고 메뉴·`run all`은 없다."""
+    assert runner.main(["run", "SC-VDE-005", "--no-save",
+                        "--now", "1760000000"]) == 0
+    assert runner.main(["run", "all", "--transport", "stage7"]) == 2
+    assert runner.main([]) == 2
+    assert callable(service_run.run_service_session)
+
+
+if __name__ == "__main__":
+    for name, value in sorted(globals().items()):
+        if name.startswith("test_") and callable(value):
+            value()
+            print(f"  {name} OK")
+    print("PASS: Phase G persistent session 계약")

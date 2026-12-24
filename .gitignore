@@ -1,0 +1,72 @@
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ============================================================
+# macOS · 편집기
+# ============================================================
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Excel 임시 잠금 파일 (~$파일명.xlsx)
+~$*.xlsx
+
+# ============================================================
+# 대용량 · 부수 자료 (저장소에 넣지 않음)
+# ============================================================
+# 참고 논문·표준 PDF — 저작권·용량 문제로 올리지 않는다
+references/
+
+# Local documentation and experiment results at the repository root.
+/docs/
+/wiki/
+/results/
+
+# Local test outputs and hardware notes
+/VDETER/results/phase-g/unit-test-session/
+/VDETER/STAGE3_PI5_B210_TESTING.md
+
+# ============================================================
+# 로컬 전용 — 업로드 대상 아님
+# ============================================================
+# Local development checkout
+VDETER_Link/
+
+# GNU Radio 실험용 플로우그래프 (RF 벤치 로컬 작업물, 재생성 가능)
+grc/
+
+# ============================================================
+# Persistent standalone state
+# ============================================================
+# 자격 산물·run evidence·lock (var/)과 identity 저장소(개인키 포함)는
+# git 밖의 기계 로컬 state다. 코드 업데이트가 삭제·덮어쓰지 않는다.
+/var/
+/identity/
+/identity-archive/
+/.identity-staging-*/
+/hardware.toml
+
+
+# Local measurement results
+/VDETER/results/phase-i/
+/results/measurement-campaigns/
+
+# Local Stage 7 test signing key
+/VDETER/configs/b210_system/trust/roc_tbb_signer_key.pem
+
+# Local development tools and generated artifacts
+/.claude/
+/.moai/
+/CLAUDE.md
+/.mcp.json
+/.github/
+/artifacts/
+/.claudeignore
+/.git_hooks/
+/.worktreeinclude

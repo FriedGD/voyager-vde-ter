@@ -1,0 +1,31 @@
+# `SC-VDE-006-TBB-REPLAY` scenario overlay — endpoint MASS-A
+#
+# 이 파일은 **overlay 권위 기록**이다. 실제 run의 resolved TOML은
+# apps/standalone/local_config.py::generate_run_configs 가 기본 endpoint
+# 템플릿에 같은 내용을 덧붙여 만든다 — 이 파일을 resolved config로 쓰지 않는다.
+#
+# profile   : tbb-replay-received-at
+# scenario  : SC-VDE-006-TBB-REPLAY
+# manifest  : 6ae42cebde4ca0d05710079961dba0a4e456e0059732e4314eebdbb08c6f3064
+
+[tbb]
+selection_policy = "received_at"
+switch_offset_seconds = 0
+
+[[tbb.allowlist]]
+bulletin_board_version = 1
+start_time = 843696000
+fingerprint = "bea69c6ca00e734721cddb9df677f7b522ec8e46b5f01736edc80017171ce5e0"
+
+[[tbb.allowlist]]
+bulletin_board_version = 2
+start_time = 843750424
+fingerprint = "53c13d376ca7bdfb28b2eea777486612f5b9c3d6bd67a3837263b5c988343ff3"
+
+[scenario_tbb_replay]
+profile_id = "tbb-replay-received-at"
+scenario_id = "SC-VDE-006-TBB-REPLAY"
+canonical_bringup_corpus_id = "A"
+corpus_manifest_relpath = "configs/b210_system/scenarios/tbb-replay-received-at/corpus/manifest.json"
+corpus_manifest_sha256 = "6ae42cebde4ca0d05710079961dba0a4e456e0059732e4314eebdbb08c6f3064"
+allowed_tx_corpus_ids = []
