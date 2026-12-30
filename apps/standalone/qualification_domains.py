@@ -15,8 +15,9 @@
                       builder·reference 발급/검증·영역 분류기·installation
                       manifest·qualification에서 실행하는 시험 코드. 변경 시
                       **software bundle 재실행**으로 검증한다.
-  - ``non_binding`` : 일반 Markdown·보고서·개발 메모·이미지 등 실행 판정과
-                      무관한 열람 자료. 자격 결속이 아니다.
+  - ``non_binding`` : 일반 Markdown·보고서·개발 메모·이미지·독립 MATLAB
+                      시뮬레이션(``matlab/``) 등 SDR 실행 판정과 무관한 자료.
+                      자격 결속이 아니다.
 
 규칙은 경로 패턴이며, 미분류 실행 파일은 **operation**으로 떨어져 fail-safe
 하다(사용자 지정). qualification 시험 파일은 비결속이 아니라 tooling이다.
@@ -102,6 +103,8 @@ def _is_non_binding(p: str) -> bool:
     if p in _NON_BINDING_FILES or name in _NON_BINDING_NAMES:
         return True
     if p.startswith("docs/") or "/docs/" in p:
+        return True
+    if p.startswith("matlab/"):
         return True
     return p.lower().endswith(_NON_BINDING_SUFFIXES)
 

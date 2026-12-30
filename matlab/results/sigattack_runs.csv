@@ -1,0 +1,2301 @@
+cond_id,group,label,scenario,link,assumption,km,fading,jamFrag,defense,attackerMode,policy,run,ais_slot,collision,status,baseline_status
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,1,365,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,2,2085,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,3,1862,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,4,1472,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,5,261,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,6,1816,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,7,1365,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,8,2131,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,9,1461,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,10,200,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,11,545,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,12,106,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,13,454,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,14,1988,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,15,586,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,16,1417,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,17,1469,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,18,1601,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,19,317,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,20,21,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,21,1833,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,22,1839,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,23,1255,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,24,1419,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,25,2236,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,26,206,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,27,114,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,28,2099,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,29,621,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,30,990,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,31,2204,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,32,1541,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,33,1609,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,34,234,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,35,1745,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,36,1060,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,37,2067,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,38,644,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,39,811,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,40,455,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,41,1114,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,42,1205,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,43,349,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,44,164,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,45,1961,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,46,496,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,47,972,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,48,357,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,49,1949,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,50,1521,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,51,1243,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,52,200,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,53,701,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,54,1381,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,55,738,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,56,113,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,57,806,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,58,841,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,59,443,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,60,712,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,61,1599,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,62,1329,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,63,258,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,64,1309,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,65,435,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,66,2228,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,67,175,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,68,615,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,69,821,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,70,1112,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,71,1834,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,72,1935,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,73,1893,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,74,1811,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,75,27,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,76,288,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,77,1309,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,78,1419,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,79,1007,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,80,2161,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,81,456,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,82,1283,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,83,7,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,84,449,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,85,2003,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,86,837,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,87,657,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,88,2183,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,89,309,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,90,938,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,91,1248,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,92,1161,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,93,1664,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,94,279,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,95,310,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,96,1951,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,97,362,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,98,306,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,99,1322,0,Unverified,Authenticated
+1,s1_dist,0.5 km,1,11,-,0.5,1,1,0,-,first,100,1098,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,1,365,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,2,2085,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,3,1862,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,4,1472,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,5,261,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,6,1816,0,Authenticated,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,7,1365,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,8,2131,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,9,1461,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,10,200,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,11,545,0,Authenticated,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,12,106,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,13,454,0,Authenticated,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,14,1988,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,15,586,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,16,1417,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,17,1469,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,18,1601,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,19,317,0,Authenticated,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,20,21,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,21,1833,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,22,1839,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,23,1255,0,Authenticated,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,24,1419,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,25,2236,0,Authenticated,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,26,206,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,27,114,0,Authenticated,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,28,2099,0,Authenticated,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,29,621,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,30,990,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,31,2204,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,32,1541,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,33,1609,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,34,234,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,35,1745,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,36,1060,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,37,2067,0,Authenticated,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,38,644,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,39,811,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,40,455,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,41,1114,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,42,1205,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,43,349,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,44,164,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,45,1961,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,46,496,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,47,972,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,48,357,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,49,1949,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,50,1521,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,51,1243,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,52,200,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,53,701,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,54,1381,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,55,738,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,56,113,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,57,806,0,Authenticated,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,58,841,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,59,443,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,60,712,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,61,1599,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,62,1329,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,63,258,0,Authenticated,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,64,1309,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,65,435,0,Authenticated,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,66,2228,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,67,175,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,68,615,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,69,821,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,70,1112,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,71,1834,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,72,1935,0,Authenticated,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,73,1893,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,74,1811,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,75,27,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,76,288,0,Authenticated,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,77,1309,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,78,1419,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,79,1007,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,80,2161,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,81,456,0,Authenticated,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,82,1283,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,83,7,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,84,449,0,Authenticated,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,85,2003,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,86,837,0,Authenticated,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,87,657,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,88,2183,0,Authenticated,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,89,309,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,90,938,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,91,1248,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,92,1161,0,Authenticated,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,93,1664,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,94,279,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,95,310,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,96,1951,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,97,362,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,98,306,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,99,1322,0,Unverified,Authenticated
+2,s1_dist,2.0 km,1,11,-,2,1,1,0,-,first,100,1098,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,1,365,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,2,2085,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,3,1862,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,4,1472,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,5,261,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,6,1816,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,7,1365,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,8,2131,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,9,1461,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,10,200,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,11,545,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,12,106,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,13,454,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,14,1988,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,15,586,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,16,1417,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,17,1469,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,18,1601,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,19,317,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,20,21,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,21,1833,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,22,1839,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,23,1255,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,24,1419,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,25,2236,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,26,206,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,27,114,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,28,2099,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,29,621,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,30,990,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,31,2204,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,32,1541,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,33,1609,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,34,234,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,35,1745,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,36,1060,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,37,2067,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,38,644,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,39,811,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,40,455,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,41,1114,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,42,1205,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,43,349,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,44,164,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,45,1961,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,46,496,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,47,972,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,48,357,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,49,1949,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,50,1521,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,51,1243,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,52,200,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,53,701,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,54,1381,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,55,738,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,56,113,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,57,806,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,58,841,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,59,443,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,60,712,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,61,1599,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,62,1329,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,63,258,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,64,1309,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,65,435,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,66,2228,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,67,175,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,68,615,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,69,821,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,70,1112,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,71,1834,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,72,1935,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,73,1893,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,74,1811,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,75,27,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,76,288,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,77,1309,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,78,1419,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,79,1007,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,80,2161,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,81,456,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,82,1283,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,83,7,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,84,449,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,85,2003,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,86,837,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,87,657,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,88,2183,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,89,309,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,90,938,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,91,1248,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,92,1161,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,93,1664,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,94,279,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,95,310,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,96,1951,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,97,362,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,98,306,0,Unverified,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,99,1322,0,Authenticated,Authenticated
+3,s1_dist,3.5 km,1,11,-,3.5,1,1,0,-,first,100,1098,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,1,365,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,2,2085,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,3,1862,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,4,1472,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,5,261,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,6,1816,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,7,1365,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,8,2131,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,9,1461,0,Unverified,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,10,200,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,11,545,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,12,106,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,13,454,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,14,1988,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,15,586,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,16,1417,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,17,1469,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,18,1601,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,19,317,0,Unverified,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,20,21,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,21,1833,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,22,1839,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,23,1255,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,24,1419,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,25,2236,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,26,206,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,27,114,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,28,2099,0,Unverified,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,29,621,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,30,990,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,31,2204,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,32,1541,0,Unverified,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,33,1609,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,34,234,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,35,1745,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,36,1060,0,Unverified,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,37,2067,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,38,644,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,39,811,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,40,455,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,41,1114,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,42,1205,0,Unverified,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,43,349,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,44,164,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,45,1961,0,Unverified,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,46,496,0,Unverified,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,47,972,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,48,357,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,49,1949,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,50,1521,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,51,1243,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,52,200,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,53,701,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,54,1381,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,55,738,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,56,113,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,57,806,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,58,841,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,59,443,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,60,712,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,61,1599,0,Unverified,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,62,1329,0,Unverified,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,63,258,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,64,1309,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,65,435,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,66,2228,0,Unverified,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,67,175,0,Unverified,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,68,615,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,69,821,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,70,1112,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,71,1834,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,72,1935,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,73,1893,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,74,1811,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,75,27,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,76,288,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,77,1309,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,78,1419,0,Unverified,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,79,1007,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,80,2161,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,81,456,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,82,1283,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,83,7,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,84,449,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,85,2003,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,86,837,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,87,657,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,88,2183,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,89,309,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,90,938,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,91,1248,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,92,1161,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,93,1664,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,94,279,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,95,310,0,Authenticated,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,96,1951,0,Unverified,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,97,362,0,Unverified,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,98,306,0,Unverified,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,99,1322,0,Unverified,Authenticated
+4,s1_dist,5.0 km,1,11,-,5,1,1,0,-,first,100,1098,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,1,365,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,2,2085,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,3,1862,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,4,1472,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,5,261,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,6,1816,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,7,1365,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,8,2131,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,9,1461,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,10,200,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,11,545,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,12,106,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,13,454,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,14,1988,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,15,586,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,16,1417,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,17,1469,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,18,1601,0,Unverified,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,19,317,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,20,21,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,21,1833,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,22,1839,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,23,1255,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,24,1419,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,25,2236,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,26,206,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,27,114,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,28,2099,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,29,621,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,30,990,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,31,2204,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,32,1541,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,33,1609,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,34,234,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,35,1745,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,36,1060,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,37,2067,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,38,644,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,39,811,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,40,455,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,41,1114,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,42,1205,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,43,349,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,44,164,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,45,1961,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,46,496,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,47,972,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,48,357,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,49,1949,0,Unverified,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,50,1521,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,51,1243,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,52,200,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,53,701,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,54,1381,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,55,738,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,56,113,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,57,806,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,58,841,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,59,443,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,60,712,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,61,1599,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,62,1329,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,63,258,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,64,1309,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,65,435,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,66,2228,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,67,175,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,68,615,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,69,821,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,70,1112,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,71,1834,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,72,1935,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,73,1893,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,74,1811,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,75,27,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,76,288,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,77,1309,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,78,1419,0,Unverified,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,79,1007,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,80,2161,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,81,456,0,Unverified,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,82,1283,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,83,7,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,84,449,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,85,2003,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,86,837,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,87,657,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,88,2183,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,89,309,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,90,938,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,91,1248,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,92,1161,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,93,1664,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,94,279,0,Unverified,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,95,310,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,96,1951,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,97,362,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,98,306,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,99,1322,0,Authenticated,Authenticated
+5,s1_dist,10.0 km,1,11,-,10,1,1,0,-,first,100,1098,0,Authenticated,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,1,365,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,2,2085,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,3,1862,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,4,1472,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,5,261,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,6,1816,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,7,1365,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,8,2131,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,9,1461,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,10,200,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,11,545,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,12,106,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,13,454,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,14,1988,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,15,586,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,16,1417,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,17,1469,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,18,1601,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,19,317,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,20,21,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,21,1833,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,22,1839,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,23,1255,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,24,1419,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,25,2236,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,26,206,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,27,114,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,28,2099,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,29,621,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,30,990,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,31,2204,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,32,1541,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,33,1609,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,34,234,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,35,1745,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,36,1060,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,37,2067,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,38,644,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,39,811,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,40,455,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,41,1114,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,42,1205,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,43,349,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,44,164,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,45,1961,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,46,496,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,47,972,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,48,357,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,49,1949,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,50,1521,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,51,1243,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,52,200,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,53,701,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,54,1381,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,55,738,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,56,113,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,57,806,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,58,841,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,59,443,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,60,712,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,61,1599,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,62,1329,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,63,258,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,64,1309,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,65,435,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,66,2228,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,67,175,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,68,615,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,69,821,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,70,1112,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,71,1834,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,72,1935,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,73,1893,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,74,1811,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,75,27,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,76,288,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,77,1309,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,78,1419,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,79,1007,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,80,2161,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,81,456,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,82,1283,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,83,7,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,84,449,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,85,2003,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,86,837,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,87,657,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,88,2183,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,89,309,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,90,938,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,91,1248,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,92,1161,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,93,1664,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,94,279,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,95,310,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,96,1951,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,97,362,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,98,306,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,99,1322,0,Unverified,Authenticated
+6,s1_def,조각 1·방어없음,1,11,-,0.5,0,1,0,-,first,100,1098,0,Unverified,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,1,365,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,2,2085,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,3,1862,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,4,1472,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,5,261,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,6,1816,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,7,1365,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,8,2131,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,9,1461,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,10,200,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,11,545,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,12,106,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,13,454,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,14,1988,0,Unverified,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,15,586,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,16,1417,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,17,1469,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,18,1601,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,19,317,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,20,21,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,21,1833,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,22,1839,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,23,1255,0,Unverified,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,24,1419,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,25,2236,0,Unverified,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,26,206,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,27,114,0,Unverified,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,28,2099,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,29,621,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,30,990,0,Unverified,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,31,2204,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,32,1541,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,33,1609,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,34,234,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,35,1745,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,36,1060,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,37,2067,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,38,644,0,Unverified,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,39,811,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,40,455,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,41,1114,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,42,1205,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,43,349,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,44,164,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,45,1961,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,46,496,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,47,972,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,48,357,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,49,1949,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,50,1521,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,51,1243,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,52,200,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,53,701,0,Unverified,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,54,1381,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,55,738,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,56,113,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,57,806,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,58,841,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,59,443,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,60,712,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,61,1599,0,Unverified,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,62,1329,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,63,258,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,64,1309,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,65,435,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,66,2228,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,67,175,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,68,615,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,69,821,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,70,1112,0,Unverified,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,71,1834,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,72,1935,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,73,1893,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,74,1811,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,75,27,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,76,288,0,Unverified,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,77,1309,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,78,1419,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,79,1007,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,80,2161,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,81,456,0,Unverified,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,82,1283,0,Unverified,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,83,7,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,84,449,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,85,2003,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,86,837,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,87,657,0,Unverified,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,88,2183,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,89,309,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,90,938,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,91,1248,0,Unverified,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,92,1161,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,93,1664,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,94,279,0,Unverified,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,95,310,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,96,1951,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,97,362,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,98,306,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,99,1322,0,Authenticated,Authenticated
+7,s1_def,조각 1·방어,1,11,-,0.5,0,1,1,-,first,100,1098,0,Authenticated,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,1,365,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,2,2085,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,3,1862,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,4,1472,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,5,261,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,6,1816,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,7,1365,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,8,2131,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,9,1461,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,10,200,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,11,545,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,12,106,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,13,454,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,14,1988,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,15,586,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,16,1417,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,17,1469,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,18,1601,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,19,317,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,20,21,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,21,1833,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,22,1839,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,23,1255,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,24,1419,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,25,2236,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,26,206,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,27,114,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,28,2099,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,29,621,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,30,990,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,31,2204,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,32,1541,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,33,1609,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,34,234,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,35,1745,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,36,1060,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,37,2067,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,38,644,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,39,811,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,40,455,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,41,1114,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,42,1205,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,43,349,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,44,164,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,45,1961,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,46,496,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,47,972,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,48,357,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,49,1949,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,50,1521,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,51,1243,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,52,200,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,53,701,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,54,1381,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,55,738,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,56,113,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,57,806,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,58,841,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,59,443,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,60,712,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,61,1599,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,62,1329,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,63,258,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,64,1309,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,65,435,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,66,2228,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,67,175,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,68,615,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,69,821,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,70,1112,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,71,1834,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,72,1935,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,73,1893,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,74,1811,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,75,27,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,76,288,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,77,1309,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,78,1419,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,79,1007,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,80,2161,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,81,456,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,82,1283,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,83,7,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,84,449,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,85,2003,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,86,837,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,87,657,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,88,2183,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,89,309,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,90,938,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,91,1248,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,92,1161,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,93,1664,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,94,279,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,95,310,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,96,1951,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,97,362,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,98,306,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,99,1322,0,Unverified,Authenticated
+8,s1_def,조각 2·방어없음,1,11,-,0.5,0,2,0,-,first,100,1098,0,Unverified,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,1,365,0,Unverified,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,2,2085,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,3,1862,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,4,1472,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,5,261,0,Unverified,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,6,1816,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,7,1365,0,Unverified,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,8,2131,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,9,1461,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,10,200,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,11,545,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,12,106,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,13,454,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,14,1988,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,15,586,0,Unverified,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,16,1417,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,17,1469,0,Unverified,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,18,1601,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,19,317,0,Unverified,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,20,21,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,21,1833,0,Unverified,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,22,1839,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,23,1255,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,24,1419,0,Unverified,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,25,2236,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,26,206,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,27,114,0,Unverified,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,28,2099,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,29,621,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,30,990,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,31,2204,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,32,1541,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,33,1609,0,Unverified,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,34,234,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,35,1745,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,36,1060,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,37,2067,0,Unverified,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,38,644,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,39,811,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,40,455,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,41,1114,0,Unverified,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,42,1205,0,Unverified,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,43,349,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,44,164,0,Unverified,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,45,1961,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,46,496,0,Unverified,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,47,972,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,48,357,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,49,1949,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,50,1521,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,51,1243,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,52,200,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,53,701,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,54,1381,0,Unverified,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,55,738,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,56,113,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,57,806,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,58,841,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,59,443,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,60,712,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,61,1599,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,62,1329,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,63,258,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,64,1309,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,65,435,0,Unverified,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,66,2228,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,67,175,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,68,615,0,Unverified,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,69,821,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,70,1112,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,71,1834,0,Unverified,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,72,1935,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,73,1893,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,74,1811,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,75,27,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,76,288,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,77,1309,0,Unverified,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,78,1419,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,79,1007,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,80,2161,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,81,456,0,Unverified,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,82,1283,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,83,7,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,84,449,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,85,2003,0,Unverified,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,86,837,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,87,657,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,88,2183,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,89,309,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,90,938,0,Unverified,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,91,1248,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,92,1161,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,93,1664,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,94,279,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,95,310,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,96,1951,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,97,362,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,98,306,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,99,1322,0,Authenticated,Authenticated
+9,s1_def,조각 2·방어,1,11,-,0.5,0,2,1,-,first,100,1098,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,1,365,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,2,2085,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,3,1862,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,4,1472,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,5,261,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,6,1816,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,7,1365,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,8,2131,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,9,1461,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,10,200,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,11,545,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,12,106,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,13,454,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,14,1988,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,15,586,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,16,1417,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,17,1469,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,18,1601,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,19,317,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,20,21,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,21,1833,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,22,1839,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,23,1255,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,24,1419,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,25,2236,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,26,206,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,27,114,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,28,2099,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,29,621,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,30,990,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,31,2204,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,32,1541,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,33,1609,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,34,234,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,35,1745,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,36,1060,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,37,2067,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,38,644,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,39,811,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,40,455,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,41,1114,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,42,1205,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,43,349,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,44,164,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,45,1961,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,46,496,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,47,972,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,48,357,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,49,1949,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,50,1521,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,51,1243,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,52,200,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,53,701,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,54,1381,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,55,738,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,56,113,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,57,806,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,58,841,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,59,443,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,60,712,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,61,1599,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,62,1329,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,63,258,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,64,1309,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,65,435,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,66,2228,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,67,175,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,68,615,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,69,821,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,70,1112,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,71,1834,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,72,1935,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,73,1893,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,74,1811,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,75,27,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,76,288,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,77,1309,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,78,1419,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,79,1007,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,80,2161,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,81,456,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,82,1283,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,83,7,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,84,449,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,85,2003,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,86,837,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,87,657,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,88,2183,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,89,309,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,90,938,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,91,1248,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,92,1161,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,93,1664,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,94,279,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,95,310,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,96,1951,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,97,362,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,98,306,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,99,1322,0,Unverified,Authenticated
+10,s1_def,조각 3·방어없음,1,11,-,0.5,0,3,0,-,first,100,1098,0,Unverified,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,1,365,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,2,2085,0,Unverified,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,3,1862,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,4,1472,0,Unverified,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,5,261,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,6,1816,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,7,1365,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,8,2131,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,9,1461,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,10,200,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,11,545,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,12,106,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,13,454,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,14,1988,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,15,586,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,16,1417,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,17,1469,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,18,1601,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,19,317,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,20,21,0,Unverified,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,21,1833,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,22,1839,0,Unverified,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,23,1255,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,24,1419,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,25,2236,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,26,206,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,27,114,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,28,2099,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,29,621,0,Unverified,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,30,990,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,31,2204,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,32,1541,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,33,1609,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,34,234,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,35,1745,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,36,1060,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,37,2067,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,38,644,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,39,811,0,Unverified,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,40,455,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,41,1114,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,42,1205,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,43,349,0,Unverified,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,44,164,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,45,1961,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,46,496,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,47,972,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,48,357,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,49,1949,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,50,1521,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,51,1243,0,Unverified,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,52,200,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,53,701,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,54,1381,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,55,738,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,56,113,0,Unverified,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,57,806,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,58,841,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,59,443,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,60,712,0,Unverified,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,61,1599,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,62,1329,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,63,258,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,64,1309,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,65,435,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,66,2228,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,67,175,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,68,615,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,69,821,0,Unverified,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,70,1112,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,71,1834,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,72,1935,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,73,1893,0,Unverified,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,74,1811,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,75,27,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,76,288,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,77,1309,0,Unverified,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,78,1419,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,79,1007,0,Unverified,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,80,2161,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,81,456,0,Unverified,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,82,1283,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,83,7,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,84,449,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,85,2003,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,86,837,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,87,657,0,Unverified,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,88,2183,0,Unverified,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,89,309,0,Unverified,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,90,938,0,Unverified,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,91,1248,0,Unverified,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,92,1161,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,93,1664,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,94,279,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,95,310,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,96,1951,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,97,362,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,98,306,0,Authenticated,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,99,1322,0,Unverified,Authenticated
+11,s1_def,조각 3·방어,1,11,-,0.5,0,3,1,-,first,100,1098,0,Authenticated,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,1,365,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,2,2085,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,3,1862,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,4,1472,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,5,261,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,6,1816,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,7,1365,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,8,2131,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,9,1461,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,10,200,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,11,545,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,12,106,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,13,454,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,14,1988,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,15,586,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,16,1417,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,17,1469,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,18,1601,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,19,317,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,20,21,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,21,1833,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,22,1839,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,23,1255,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,24,1419,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,25,2236,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,26,206,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,27,114,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,28,2099,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,29,621,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,30,990,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,31,2204,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,32,1541,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,33,1609,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,34,234,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,35,1745,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,36,1060,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,37,2067,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,38,644,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,39,811,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,40,455,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,41,1114,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,42,1205,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,43,349,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,44,164,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,45,1961,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,46,496,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,47,972,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,48,357,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,49,1949,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,50,1521,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,51,1243,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,52,200,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,53,701,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,54,1381,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,55,738,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,56,113,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,57,806,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,58,841,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,59,443,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,60,712,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,61,1599,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,62,1329,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,63,258,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,64,1309,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,65,435,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,66,2228,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,67,175,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,68,615,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,69,821,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,70,1112,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,71,1834,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,72,1935,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,73,1893,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,74,1811,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,75,27,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,76,288,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,77,1309,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,78,1419,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,79,1007,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,80,2161,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,81,456,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,82,1283,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,83,7,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,84,449,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,85,2003,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,86,837,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,87,657,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,88,2183,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,89,309,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,90,938,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,91,1248,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,92,1161,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,93,1664,1,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,94,279,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,95,310,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,96,1951,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,97,362,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,98,306,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,99,1322,0,Authentication failed,Authenticated
+12,s2,링크17·asc·기존,2,17,asc,0.5,0,1,0,mix,first,100,1098,1,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,1,365,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,2,2085,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,3,1862,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,4,1472,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,5,261,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,6,1816,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,7,1365,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,8,2131,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,9,1461,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,10,200,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,11,545,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,12,106,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,13,454,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,14,1988,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,15,586,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,16,1417,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,17,1469,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,18,1601,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,19,317,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,20,21,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,21,1833,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,22,1839,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,23,1255,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,24,1419,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,25,2236,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,26,206,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,27,114,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,28,2099,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,29,621,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,30,990,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,31,2204,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,32,1541,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,33,1609,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,34,234,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,35,1745,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,36,1060,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,37,2067,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,38,644,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,39,811,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,40,455,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,41,1114,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,42,1205,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,43,349,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,44,164,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,45,1961,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,46,496,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,47,972,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,48,357,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,49,1949,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,50,1521,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,51,1243,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,52,200,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,53,701,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,54,1381,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,55,738,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,56,113,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,57,806,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,58,841,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,59,443,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,60,712,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,61,1599,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,62,1329,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,63,258,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,64,1309,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,65,435,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,66,2228,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,67,175,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,68,615,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,69,821,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,70,1112,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,71,1834,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,72,1935,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,73,1893,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,74,1811,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,75,27,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,76,288,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,77,1309,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,78,1419,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,79,1007,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,80,2161,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,81,456,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,82,1283,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,83,7,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,84,449,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,85,2003,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,86,837,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,87,657,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,88,2183,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,89,309,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,90,938,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,91,1248,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,92,1161,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,93,1664,0,Authenticated,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,94,279,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,95,310,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,96,1951,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,97,362,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,98,306,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,99,1322,0,Authentication failed,Authenticated
+13,s2,링크17·asc·RAC전용,2,17,asc,0.5,0,1,0,rac,first,100,1098,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,1,365,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,2,2085,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,3,1862,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,4,1472,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,5,261,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,6,1816,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,7,1365,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,8,2131,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,9,1461,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,10,200,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,11,545,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,12,106,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,13,454,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,14,1988,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,15,586,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,16,1417,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,17,1469,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,18,1601,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,19,317,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,20,21,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,21,1833,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,22,1839,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,23,1255,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,24,1419,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,25,2236,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,26,206,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,27,114,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,28,2099,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,29,621,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,30,990,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,31,2204,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,32,1541,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,33,1609,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,34,234,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,35,1745,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,36,1060,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,37,2067,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,38,644,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,39,811,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,40,455,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,41,1114,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,42,1205,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,43,349,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,44,164,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,45,1961,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,46,496,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,47,972,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,48,357,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,49,1949,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,50,1521,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,51,1243,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,52,200,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,53,701,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,54,1381,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,55,738,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,56,113,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,57,806,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,58,841,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,59,443,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,60,712,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,61,1599,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,62,1329,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,63,258,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,64,1309,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,65,435,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,66,2228,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,67,175,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,68,615,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,69,821,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,70,1112,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,71,1834,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,72,1935,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,73,1893,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,74,1811,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,75,27,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,76,288,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,77,1309,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,78,1419,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,79,1007,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,80,2161,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,81,456,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,82,1283,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,83,7,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,84,449,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,85,2003,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,86,837,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,87,657,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,88,2183,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,89,309,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,90,938,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,91,1248,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,92,1161,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,93,1664,1,Authentication failed,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,94,279,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,95,310,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,96,1951,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,97,362,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,98,306,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,99,1322,0,Authenticated,Authenticated
+14,s2,링크17·asc·방어,2,17,asc,0.5,0,1,0,mix,wait,100,1098,1,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,1,365,1,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,2,2085,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,3,1862,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,4,1472,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,5,261,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,6,1816,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,7,1365,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,8,2131,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,9,1461,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,10,200,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,11,545,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,12,106,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,13,454,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,14,1988,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,15,586,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,16,1417,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,17,1469,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,18,1601,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,19,317,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,20,21,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,21,1833,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,22,1839,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,23,1255,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,24,1419,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,25,2236,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,26,206,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,27,114,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,28,2099,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,29,621,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,30,990,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,31,2204,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,32,1541,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,33,1609,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,34,234,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,35,1745,1,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,36,1060,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,37,2067,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,38,644,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,39,811,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,40,455,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,41,1114,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,42,1205,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,43,349,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,44,164,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,45,1961,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,46,496,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,47,972,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,48,357,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,49,1949,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,50,1521,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,51,1243,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,52,200,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,53,701,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,54,1381,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,55,738,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,56,113,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,57,806,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,58,841,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,59,443,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,60,712,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,61,1599,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,62,1329,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,63,258,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,64,1309,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,65,435,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,66,2228,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,67,175,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,68,615,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,69,821,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,70,1112,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,71,1834,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,72,1935,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,73,1893,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,74,1811,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,75,27,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,76,288,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,77,1309,1,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,78,1419,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,79,1007,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,80,2161,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,81,456,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,82,1283,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,83,7,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,84,449,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,85,2003,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,86,837,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,87,657,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,88,2183,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,89,309,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,90,938,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,91,1248,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,92,1161,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,93,1664,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,94,279,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,95,310,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,96,1951,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,97,362,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,98,306,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,99,1322,0,Authentication failed,Authenticated
+15,s2,링크17·rac·기존,2,17,rac,0.5,0,1,0,mix,first,100,1098,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,1,365,1,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,2,2085,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,3,1862,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,4,1472,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,5,261,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,6,1816,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,7,1365,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,8,2131,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,9,1461,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,10,200,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,11,545,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,12,106,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,13,454,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,14,1988,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,15,586,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,16,1417,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,17,1469,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,18,1601,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,19,317,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,20,21,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,21,1833,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,22,1839,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,23,1255,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,24,1419,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,25,2236,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,26,206,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,27,114,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,28,2099,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,29,621,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,30,990,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,31,2204,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,32,1541,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,33,1609,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,34,234,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,35,1745,1,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,36,1060,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,37,2067,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,38,644,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,39,811,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,40,455,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,41,1114,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,42,1205,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,43,349,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,44,164,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,45,1961,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,46,496,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,47,972,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,48,357,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,49,1949,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,50,1521,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,51,1243,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,52,200,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,53,701,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,54,1381,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,55,738,1,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,56,113,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,57,806,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,58,841,1,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,59,443,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,60,712,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,61,1599,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,62,1329,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,63,258,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,64,1309,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,65,435,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,66,2228,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,67,175,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,68,615,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,69,821,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,70,1112,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,71,1834,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,72,1935,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,73,1893,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,74,1811,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,75,27,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,76,288,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,77,1309,1,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,78,1419,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,79,1007,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,80,2161,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,81,456,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,82,1283,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,83,7,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,84,449,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,85,2003,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,86,837,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,87,657,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,88,2183,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,89,309,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,90,938,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,91,1248,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,92,1161,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,93,1664,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,94,279,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,95,310,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,96,1951,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,97,362,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,98,306,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,99,1322,0,Authentication failed,Authenticated
+16,s2,링크17·rac·RAC전용,2,17,rac,0.5,0,1,0,rac,first,100,1098,0,Authentication failed,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,1,365,1,Authentication failed,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,2,2085,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,3,1862,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,4,1472,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,5,261,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,6,1816,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,7,1365,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,8,2131,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,9,1461,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,10,200,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,11,545,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,12,106,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,13,454,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,14,1988,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,15,586,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,16,1417,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,17,1469,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,18,1601,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,19,317,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,20,21,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,21,1833,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,22,1839,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,23,1255,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,24,1419,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,25,2236,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,26,206,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,27,114,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,28,2099,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,29,621,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,30,990,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,31,2204,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,32,1541,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,33,1609,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,34,234,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,35,1745,1,Authentication failed,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,36,1060,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,37,2067,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,38,644,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,39,811,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,40,455,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,41,1114,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,42,1205,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,43,349,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,44,164,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,45,1961,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,46,496,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,47,972,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,48,357,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,49,1949,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,50,1521,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,51,1243,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,52,200,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,53,701,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,54,1381,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,55,738,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,56,113,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,57,806,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,58,841,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,59,443,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,60,712,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,61,1599,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,62,1329,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,63,258,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,64,1309,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,65,435,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,66,2228,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,67,175,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,68,615,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,69,821,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,70,1112,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,71,1834,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,72,1935,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,73,1893,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,74,1811,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,75,27,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,76,288,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,77,1309,1,Authentication failed,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,78,1419,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,79,1007,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,80,2161,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,81,456,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,82,1283,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,83,7,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,84,449,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,85,2003,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,86,837,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,87,657,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,88,2183,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,89,309,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,90,938,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,91,1248,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,92,1161,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,93,1664,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,94,279,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,95,310,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,96,1951,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,97,362,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,98,306,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,99,1322,0,Authenticated,Authenticated
+17,s2,링크17·rac·방어,2,17,rac,0.5,0,1,0,mix,wait,100,1098,0,Authenticated,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,1,365,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,2,2085,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,3,1862,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,4,1472,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,5,261,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,6,1816,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,7,1365,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,8,2131,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,9,1461,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,10,200,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,11,545,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,12,106,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,13,454,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,14,1988,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,15,586,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,16,1417,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,17,1469,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,18,1601,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,19,317,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,20,21,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,21,1833,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,22,1839,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,23,1255,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,24,1419,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,25,2236,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,26,206,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,27,114,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,28,2099,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,29,621,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,30,990,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,31,2204,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,32,1541,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,33,1609,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,34,234,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,35,1745,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,36,1060,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,37,2067,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,38,644,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,39,811,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,40,455,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,41,1114,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,42,1205,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,43,349,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,44,164,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,45,1961,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,46,496,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,47,972,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,48,357,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,49,1949,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,50,1521,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,51,1243,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,52,200,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,53,701,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,54,1381,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,55,738,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,56,113,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,57,806,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,58,841,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,59,443,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,60,712,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,61,1599,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,62,1329,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,63,258,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,64,1309,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,65,435,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,66,2228,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,67,175,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,68,615,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,69,821,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,70,1112,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,71,1834,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,72,1935,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,73,1893,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,74,1811,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,75,27,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,76,288,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,77,1309,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,78,1419,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,79,1007,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,80,2161,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,81,456,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,82,1283,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,83,7,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,84,449,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,85,2003,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,86,837,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,87,657,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,88,2183,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,89,309,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,90,938,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,91,1248,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,92,1161,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,93,1664,1,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,94,279,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,95,310,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,96,1951,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,97,362,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,98,306,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,99,1322,0,Authentication failed,Authenticated
+18,s2,링크19·asc·기존,2,19,asc,0.5,0,1,0,mix,first,100,1098,1,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,1,365,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,2,2085,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,3,1862,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,4,1472,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,5,261,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,6,1816,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,7,1365,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,8,2131,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,9,1461,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,10,200,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,11,545,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,12,106,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,13,454,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,14,1988,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,15,586,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,16,1417,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,17,1469,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,18,1601,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,19,317,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,20,21,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,21,1833,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,22,1839,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,23,1255,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,24,1419,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,25,2236,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,26,206,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,27,114,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,28,2099,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,29,621,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,30,990,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,31,2204,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,32,1541,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,33,1609,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,34,234,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,35,1745,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,36,1060,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,37,2067,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,38,644,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,39,811,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,40,455,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,41,1114,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,42,1205,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,43,349,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,44,164,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,45,1961,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,46,496,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,47,972,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,48,357,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,49,1949,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,50,1521,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,51,1243,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,52,200,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,53,701,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,54,1381,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,55,738,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,56,113,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,57,806,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,58,841,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,59,443,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,60,712,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,61,1599,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,62,1329,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,63,258,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,64,1309,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,65,435,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,66,2228,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,67,175,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,68,615,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,69,821,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,70,1112,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,71,1834,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,72,1935,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,73,1893,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,74,1811,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,75,27,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,76,288,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,77,1309,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,78,1419,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,79,1007,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,80,2161,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,81,456,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,82,1283,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,83,7,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,84,449,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,85,2003,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,86,837,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,87,657,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,88,2183,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,89,309,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,90,938,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,91,1248,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,92,1161,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,93,1664,0,Authenticated,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,94,279,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,95,310,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,96,1951,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,97,362,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,98,306,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,99,1322,0,Authentication failed,Authenticated
+19,s2,링크19·asc·RAC전용,2,19,asc,0.5,0,1,0,rac,first,100,1098,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,1,365,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,2,2085,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,3,1862,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,4,1472,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,5,261,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,6,1816,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,7,1365,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,8,2131,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,9,1461,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,10,200,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,11,545,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,12,106,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,13,454,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,14,1988,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,15,586,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,16,1417,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,17,1469,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,18,1601,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,19,317,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,20,21,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,21,1833,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,22,1839,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,23,1255,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,24,1419,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,25,2236,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,26,206,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,27,114,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,28,2099,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,29,621,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,30,990,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,31,2204,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,32,1541,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,33,1609,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,34,234,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,35,1745,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,36,1060,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,37,2067,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,38,644,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,39,811,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,40,455,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,41,1114,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,42,1205,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,43,349,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,44,164,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,45,1961,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,46,496,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,47,972,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,48,357,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,49,1949,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,50,1521,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,51,1243,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,52,200,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,53,701,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,54,1381,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,55,738,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,56,113,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,57,806,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,58,841,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,59,443,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,60,712,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,61,1599,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,62,1329,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,63,258,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,64,1309,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,65,435,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,66,2228,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,67,175,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,68,615,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,69,821,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,70,1112,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,71,1834,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,72,1935,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,73,1893,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,74,1811,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,75,27,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,76,288,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,77,1309,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,78,1419,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,79,1007,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,80,2161,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,81,456,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,82,1283,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,83,7,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,84,449,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,85,2003,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,86,837,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,87,657,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,88,2183,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,89,309,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,90,938,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,91,1248,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,92,1161,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,93,1664,1,Authentication failed,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,94,279,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,95,310,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,96,1951,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,97,362,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,98,306,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,99,1322,0,Authenticated,Authenticated
+20,s2,링크19·asc·방어,2,19,asc,0.5,0,1,0,mix,wait,100,1098,1,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,1,365,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,2,2085,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,3,1862,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,4,1472,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,5,261,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,6,1816,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,7,1365,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,8,2131,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,9,1461,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,10,200,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,11,545,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,12,106,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,13,454,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,14,1988,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,15,586,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,16,1417,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,17,1469,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,18,1601,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,19,317,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,20,21,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,21,1833,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,22,1839,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,23,1255,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,24,1419,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,25,2236,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,26,206,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,27,114,1,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,28,2099,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,29,621,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,30,990,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,31,2204,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,32,1541,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,33,1609,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,34,234,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,35,1745,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,36,1060,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,37,2067,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,38,644,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,39,811,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,40,455,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,41,1114,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,42,1205,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,43,349,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,44,164,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,45,1961,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,46,496,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,47,972,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,48,357,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,49,1949,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,50,1521,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,51,1243,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,52,200,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,53,701,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,54,1381,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,55,738,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,56,113,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,57,806,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,58,841,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,59,443,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,60,712,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,61,1599,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,62,1329,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,63,258,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,64,1309,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,65,435,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,66,2228,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,67,175,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,68,615,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,69,821,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,70,1112,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,71,1834,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,72,1935,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,73,1893,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,74,1811,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,75,27,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,76,288,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,77,1309,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,78,1419,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,79,1007,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,80,2161,1,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,81,456,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,82,1283,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,83,7,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,84,449,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,85,2003,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,86,837,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,87,657,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,88,2183,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,89,309,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,90,938,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,91,1248,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,92,1161,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,93,1664,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,94,279,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,95,310,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,96,1951,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,97,362,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,98,306,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,99,1322,0,Authentication failed,Authenticated
+21,s2,링크19·rac·기존,2,19,rac,0.5,0,1,0,mix,first,100,1098,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,1,365,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,2,2085,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,3,1862,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,4,1472,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,5,261,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,6,1816,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,7,1365,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,8,2131,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,9,1461,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,10,200,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,11,545,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,12,106,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,13,454,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,14,1988,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,15,586,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,16,1417,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,17,1469,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,18,1601,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,19,317,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,20,21,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,21,1833,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,22,1839,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,23,1255,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,24,1419,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,25,2236,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,26,206,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,27,114,1,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,28,2099,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,29,621,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,30,990,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,31,2204,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,32,1541,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,33,1609,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,34,234,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,35,1745,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,36,1060,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,37,2067,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,38,644,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,39,811,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,40,455,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,41,1114,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,42,1205,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,43,349,1,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,44,164,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,45,1961,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,46,496,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,47,972,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,48,357,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,49,1949,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,50,1521,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,51,1243,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,52,200,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,53,701,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,54,1381,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,55,738,1,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,56,113,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,57,806,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,58,841,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,59,443,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,60,712,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,61,1599,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,62,1329,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,63,258,1,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,64,1309,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,65,435,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,66,2228,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,67,175,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,68,615,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,69,821,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,70,1112,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,71,1834,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,72,1935,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,73,1893,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,74,1811,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,75,27,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,76,288,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,77,1309,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,78,1419,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,79,1007,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,80,2161,1,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,81,456,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,82,1283,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,83,7,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,84,449,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,85,2003,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,86,837,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,87,657,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,88,2183,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,89,309,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,90,938,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,91,1248,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,92,1161,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,93,1664,1,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,94,279,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,95,310,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,96,1951,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,97,362,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,98,306,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,99,1322,0,Authentication failed,Authenticated
+22,s2,링크19·rac·RAC전용,2,19,rac,0.5,0,1,0,rac,first,100,1098,0,Authentication failed,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,1,365,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,2,2085,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,3,1862,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,4,1472,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,5,261,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,6,1816,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,7,1365,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,8,2131,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,9,1461,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,10,200,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,11,545,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,12,106,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,13,454,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,14,1988,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,15,586,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,16,1417,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,17,1469,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,18,1601,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,19,317,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,20,21,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,21,1833,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,22,1839,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,23,1255,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,24,1419,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,25,2236,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,26,206,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,27,114,1,Authentication failed,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,28,2099,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,29,621,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,30,990,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,31,2204,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,32,1541,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,33,1609,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,34,234,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,35,1745,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,36,1060,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,37,2067,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,38,644,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,39,811,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,40,455,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,41,1114,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,42,1205,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,43,349,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,44,164,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,45,1961,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,46,496,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,47,972,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,48,357,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,49,1949,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,50,1521,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,51,1243,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,52,200,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,53,701,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,54,1381,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,55,738,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,56,113,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,57,806,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,58,841,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,59,443,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,60,712,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,61,1599,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,62,1329,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,63,258,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,64,1309,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,65,435,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,66,2228,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,67,175,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,68,615,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,69,821,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,70,1112,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,71,1834,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,72,1935,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,73,1893,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,74,1811,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,75,27,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,76,288,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,77,1309,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,78,1419,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,79,1007,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,80,2161,1,Authentication failed,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,81,456,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,82,1283,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,83,7,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,84,449,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,85,2003,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,86,837,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,87,657,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,88,2183,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,89,309,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,90,938,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,91,1248,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,92,1161,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,93,1664,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,94,279,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,95,310,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,96,1951,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,97,362,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,98,306,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,99,1322,0,Authenticated,Authenticated
+23,s2,링크19·rac·방어,2,19,rac,0.5,0,1,0,mix,wait,100,1098,0,Authenticated,Authenticated

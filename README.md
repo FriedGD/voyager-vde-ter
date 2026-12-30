@@ -1,20 +1,23 @@
-# VDETER — Team Voyager
+# VOYAGER — VDE-TER Open sYstem for Attack Generation, Evaluation, and Research
 
 ## 1. Project Overview
 
-VDETER is **an experimental testbed** for operating and evaluating VDE-TER
-communication between Maritime Autonomous Surface Ships (MASS) and a Remote
-Operations Centre (ROC).
+VOYAGER (VDE-TER Open sYstem for Attack Generation, Evaluation, and Research)
+is **an experimental testbed** developed by Team Voyager for operating and
+evaluating VDE-TER communication between Maritime Autonomous Surface Ships
+(MASS) and a Remote Operations Centre (ROC).
 
 The primary goals of the project are **to reproduce VDE-TER behavior in a
 controlled environment, identify protocol and implementation vulnerabilities,
 and develop evidence-based mitigation and revision proposals.**
 
 The testbed combines protocol software, three-node Ettus B210 RF operation,
-normal and adversarial scenarios, repeatable measurements, and independent
-evidence verification.
+normal and adversarial scenarios, repeatable measurements, independent
+evidence verification, and a standalone MATLAB simulation environment
+(`matlab/`) for evaluating VDE-TER slot-level attacks on IALA G1192 AIS
+message authentication.
 
-VDETER is designed to:
+VOYAGER is designed to:
 
 - Operate end-to-end VDE-TER communication over software and real RF paths
 - Reproduce normal behavior and security-relevant failure conditions
@@ -23,7 +26,7 @@ VDETER is designed to:
 - Evaluate mitigation approaches and proposed protocol or operational revisions
 - Preserve structured evidence for repeatable and independent analysis
 
-VDETER is intended for controlled security research and protocol improvement.
+VOYAGER is intended for controlled security research and protocol improvement.
 It is **not a production maritime communication system or an external
 certification framework.**
 
@@ -85,12 +88,26 @@ to the [license](#8-license).
 | `SC-VDE-006-TYPE0-AUTH-DEFENSE`     | Checks that MASS-A rejects the unauthenticated SI1-LIMIT4 Type 0 attack without applying its policy |
 | `SC-VDE-TYPE0-AUTH`                     | Type 0 authentication: ROC sends one Type 0 with a project-defined Type 1 signature (two packets, frames N/N+1); MASS-A applies the Type 0 policy only after certificate, signature and 60 s freshness checks succeed |
 
+### MATLAB simulation scenarios (AIS message authentication)
+
+In addition to the SDR testbed scenarios above, [`matlab/`](matlab/README.md)
+provides a standalone MATLAB simulation (with pre-computed outputs in
+`matlab/results/`) modeling IALA G1192 AIS message authentication over VDE-TER:
+
+| Scenario | Link ID | Description |
+| --- | --- | --- |
+| Selective DC slot jamming (`runScenario1.m`) | Link 11 | Distance sweep under Rician fading (`K = 6 dB`) and fragment jamming (`1`–`3`) without vs. with DC slot randomization defense |
+| Forged signature preemption (`runScenario2.m`) | Links 17, 19 | Attacker `RAC+ASC` and `RAC`-only preemption against `asc`/`rac` shore schedules under default lock-in (`first`) vs. authentication-state update defense (`wait`) |
+
+See [matlab/README.md](matlab/README.md) for MATLAB/Python setup, conformance
+checks (`checkSigAttack`), and batch reproduction (`runSigAttack`).
+
 ## 4. System Architecture
 
 ```text
                     Raspberry Pi 5 or Ubuntu host
                               |
-                    VDETER Coordinator
+                    VOYAGER Coordinator
                               |
           +-------------------+-------------------+
           |                   |                   |
@@ -114,7 +131,8 @@ Endpoint roles:
 - **MASS-B:** The **attacking vessel** in the security scenarios. It transmits the
   replay or Type 0 attack input toward MASS-A.
 
-Main repository areas:
+Main repository areas (the standalone CLI and core protocol package use the
+`vdeter` and `VDETER/` identifiers):
 
 ```text
 bin/vdeter                   Standalone launcher
@@ -124,6 +142,7 @@ VDETER/src/vdeter/           Link, MAC, PHY, radio, and system implementation
 VDETER/apps/                 Coordinator and endpoint process entry points
 VDETER/tests/, tests/        Protocol, application, and standalone tests
 VDETER/tools/, tools/        Verification, evidence, and development tools
+matlab/                      Standalone MATLAB simulation for AIS authentication attacks & defenses (with pre-computed results)
 identity/, var/              Local identity, runtime state, and run evidence
 hardware.toml                Hardware and wiring declaration
 ```
@@ -202,7 +221,7 @@ vdeter status
 
 ### 6.1 Platform and Software Dependencies
 
-VDETER was developed and tested in a Linux-based research environment.
+VOYAGER was developed and tested in a Linux-based research environment.
 The Stage 3 B210 hardware verification tools check for the following
 versions. These checks are stricter than the general setup requirements.
 
@@ -219,7 +238,7 @@ Compatibility with other software configurations has not been fully evaluated.
 
 ### 6.2 Raspberry Pi-Specific Dependencies
 
-The reference hardware platform is the Raspberry Pi 5. Although VDETER
+The reference hardware platform is the Raspberry Pi 5. Although VOYAGER
 provides partial support for generic Ubuntu hosts, some hardware checks
 and session cleanup procedures call the Raspberry Pi utility `vcgencmd`.
 On hosts without this utility, an experiment may fail during cleanup even
@@ -276,7 +295,7 @@ Exactly one scenario ID must be supplied. The available IDs are listed in
 | ----------------------------- | -------------------------------------------------------------------------------- |
 | `--case normal\|forged\|both` | Select the certificate case for `SC-VDE-001`                                     |
 | `--repeat N`                  | Run one explicitly selected scenario sequentially `N` times in one hardware session; cannot be combined with `--case both` |
-| `--run-id ID`                 | Optionally assign a descriptive run ID; if omitted, VDETER generates one automatically |
+| `--run-id ID`                 | Optionally assign a descriptive run ID; if omitted, VOYAGER generates one automatically |
 | `--diagnostics`               | Increase evidence instrumentation detail                                         |
 | `--json`                      | Print the final run summary as JSON                                              |
 | `--no-progress`               | Print plain status lines without the progress bar                                |
@@ -323,11 +342,11 @@ qualification reference.
 
 Copyright (C) 2026 Team Voyager
 
-The original VDETER code in this repository is licensed under the
+The original VOYAGER code in this repository is licensed under the
 [GNU General Public License, version 3 only](LICENSE) (`GPL-3.0-only`).
 You may redistribute and modify it under the terms of that license.
 Third-party materials remain subject to their respective licenses.
 
-VDETER is distributed without any warranty, including the implied warranties
+VOYAGER is distributed without any warranty, including the implied warranties
 of merchantability or fitness for a particular purpose. See the [LICENSE](LICENSE)
 file for the full terms.

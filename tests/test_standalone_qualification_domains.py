@@ -86,6 +86,8 @@ def test_known_files_classify_to_expected_domain():
         "README.md": qd.TEST_DOC,
         ".gitignore": qd.TEST_DOC,
         "docs/diagram.jpg": qd.TEST_DOC,
+        "matlab/runSigAttack.m": qd.TEST_DOC,
+        "matlab/sig_ecdsa.py": qd.TEST_DOC,
     }
     for path, expected in cases.items():
         assert qd.classify(path) == expected, path
@@ -103,6 +105,8 @@ def test_classify_domains_multi_membership_v2():
         qd.TOOLING, qd.OPERATION)
     assert qd.classify_domains("bin/vdeter") == (qd.TOOLING, qd.OPERATION)
     assert qd.classify_domains("README.md") == (qd.NON_BINDING,)
+    assert qd.classify_domains("matlab/runSigAttack.m") == (qd.NON_BINDING,)
+    assert qd.classify_domains("matlab/sig_ecdsa.py") == (qd.NON_BINDING,)
     assert qd.classify_domains("VDETER/tests/unit/test_x.py") == (qd.TOOLING,)
     assert qd.classify_domains("some/unknown.py") == (qd.OPERATION,)
     assert qd.classify_domains("VDETER/src/vdeter/mac/interface.py") == (qd.RF,)

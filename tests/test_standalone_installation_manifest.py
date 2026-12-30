@@ -220,6 +220,8 @@ def test_real_repo_measure_is_self_consistent():
         record["files"], qd.TOOLING)
     assert "bin/vdeter" in record["files"]
     assert set(record["files"]["bin/vdeter"]["domains"]) == {"tooling", "operation"}
+    assert record["files"]["matlab/runSigAttack.m"]["domains"] == [qd.NON_BINDING]
+    assert record["files"]["matlab/sig_ecdsa.py"]["domains"] == [qd.NON_BINDING]
     report = im.verify_installation(Path(_REPO), record)
     assert report["pass"], (report["missing"][:3], report["mismatch"][:3],
                             report["untracked"][:3])
